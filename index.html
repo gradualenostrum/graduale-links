@@ -1,808 +1,359 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#2D241E">
-<title>Graduale Nostrum – Cantoral digital católico</title>
-<meta name="description" content="Graduale Nostrum — cantoral digital del Coro Parroquial San Francisco de Asís, Camoapa. Cantos, acordes, tonalidades y programaciones. Gratis y sin publicidad.">
-<link rel="icon" href="icon.svg">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --bg: #2D241E;
-    --surface: #362B24;
-    --surface-2: #3F332B;
-    --text: #DCCFBF;
-    --text-dim: #A99885;
-    --accent: #C89466;
-    --accent-strong: #E8D4A2;
-    --line: rgba(200, 148, 102, 0.35);
-    --line-soft: rgba(200, 148, 102, 0.18);
-  }
-  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: 'Inter', sans-serif;
-    line-height: 1.5;
-    padding-bottom: env(safe-area-inset-bottom, 0px);
-  }
-  a { color: var(--accent-strong); }
-  .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Graduale Nostrum</title><link rel="manifest" href="manifest.webmanifest"><style>
+:root{--cafe:#2C211F;--tinta:#3E322E;--oro:#B8860B;--crema:#FDFBF7;--crema2:#F3EAD3;--borde:#DCCB9A;--azul:#1155CC}
+*{box-sizing:border-box}body{margin:0;background:var(--crema);color:var(--tinta);font:15px/1.55 Roboto,system-ui,sans-serif}
+main{max-width:680px;margin:auto;padding:18px}section{display:none}section.ver{display:block}
+a{color:#805C00;word-break:break-word}h1{font-size:25px;line-height:1.2;margin:0;color:var(--cafe)}h2{font-size:18px;color:var(--cafe);margin:26px 0 8px}
+.app{display:flex;gap:16px;align-items:center}.app img{width:80px;height:80px;border-radius:18px}
+.dev{color:var(--azul);font-weight:700;text-decoration:none}small{display:block;font-size:12px}
+.botones{display:flex;gap:10px;margin:18px 0}.b{flex:1;text-align:center;padding:11px;border-radius:8px;border:1px solid var(--oro);background:var(--oro);color:#1d1412;font-weight:700;text-decoration:none}.b.sec{background:none;color:#805C00}
+[hidden]{display:none!important}.datos{display:flex;text-align:center}.datos div{flex:1;padding:0 6px;border-right:1px solid var(--borde)}.datos div:last-child{border:0}.datos b{display:block}
+.fotos{display:flex;gap:10px;overflow-x:auto;margin-top:18px}.fotos img{height:300px;border-radius:12px}
+.fila{display:flex;justify-content:space-between;align-items:center;text-decoration:none;color:var(--cafe)}
+.chip{display:inline-block;border:1px solid var(--borde);background:var(--crema2);border-radius:20px;padding:4px 14px;margin:14px 6px 0 0}
+dl{margin:0}dl div{display:flex;justify-content:space-between;gap:14px;padding:7px 0;border-bottom:1px solid var(--crema2)}dd{margin:0;text-align:right}
+table{width:100%}summary{color:#805C00;font-weight:700;padding:8px 0}.volver{display:inline-block;margin-bottom:14px}
+</style></head><body><main>
+<section id="inicio">
+<div class="app"><img src="data:image/jpeg;base64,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" alt="Ícono de Graduale Nostrum"><div><h1>Graduale Nostrum</h1><a class="dev" href="#walterium">Walterium SRL</a><small>Sin anuncios • Funciona sin internet</small></div></div>
+<div class="botones"><a class="b" id="instalar" href="graduale.apk">Instalar</a><a class="b sec" id="actualizar" href="graduale.apk" hidden>Actualizar</a><a class="b" id="abrir" hidden href="intent://gradualenostrum.github.io/graduale-links/canto#Intent;scheme=https;package=wal.walterium.graduale;end">Abrir</a></div>
+<div class="datos"><div><b data-d="descargas">—</b><small>Descargas</small></div><div><b>Todo público</b><small>Apta, católica</small></div><div><b data-d="peso">—</b><small>Tamaño</small></div></div>
+<div class="fotos"><video src="video.mp4" controls playsinline preload="metadata" style="height:300px;max-width:100%;flex:none;border-radius:12px;background:#000" onerror="this.remove()"></video><img src="f1.jpg" alt="Pantalla 1 de la app" onerror="this.remove()"><img src="f2.jpg" alt="Pantalla 2 de la app" onerror="this.remove()"><img src="f3.jpg" alt="Pantalla 3 de la app" onerror="this.remove()"><img src="f4.jpg" alt="Pantalla 4 de la app" onerror="this.remove()"><img src="f5.jpg" alt="Pantalla 5 de la app" onerror="this.remove()"><img src="f6.jpg" alt="Pantalla 6 de la app" onerror="this.remove()"><img src="f7.jpg" alt="Pantalla 7 de la app" onerror="this.remove()"></div>
+<a class="fila" href="#acerca"><h2>Acerca de esta app</h2><h2>→</h2></a><p>El cantoral digital para acompañar la liturgia: cantos, acordes, lecturas y formación.</p>
+<span class="chip">Católico</span><span class="chip">Cantoral</span><span class="chip">Liturgia</span>
+<h2>Clasificación de la app</h2><p>Apta para todo público católico.</p>
+<h2>Asistencia de la aplicación</h2>
+<p>Sitio web: <a href="https://gradualenostrum.github.io/graduale-links/">gradualenostrum.github.io/graduale-links</a><br>Teléfono: <a href="tel:+50557641820">+505 5764-1820</a><br>Correo: <a href="mailto:walteriumsrl@gmail.com">walteriumsrl@gmail.com</a><br><a href="#privacidad">Política de privacidad</a></p>
+<h2>Acerca del desarrollador</h2>
+<p>Walterium SRL<br><a href="mailto:walteriumsrl@gmail.com">walteriumsrl@gmail.com</a><br>Camoapa, Boaco, Mercado 1½ C.S.<br>Nicaragua<br>+505 5764-1820</p>
+</section>
+<section id="walterium"><a class="volver" href="#inicio">← Volver</a><h1>Walterium SRL</h1>
+<p>Walterium SRL desarrolla Graduale Nostrum, una herramienta digital al servicio de la música litúrgica y de los coros parroquiales.</p>
+<h2>Propietario</h2><p>Walter Reyes.</p><h2>Qué hacemos</h2><p>Creamos y mantenemos aplicaciones pensadas para las necesidades reales de la comunidad, claras y sin publicidad.</p>
+<h2>Contacto</h2><p><a href="mailto:walteriumsrl@gmail.com">walteriumsrl@gmail.com</a><br><a href="tel:+50557641820">+505 5764-1820</a><br>Camoapa, Boaco, Mercado 1½ C.S., Nicaragua</p></section>
+<section id="acerca"><a class="volver" href="#inicio">← Volver</a>
 
-  /* ---------- Barra superior ---------- */
-  .topbar {
-    position: sticky; top: 0; z-index: 20;
-    background: rgba(45,36,30,.94);
-    backdrop-filter: blur(8px);
-    border-bottom: 1px solid var(--line-soft);
-    padding-top: env(safe-area-inset-top, 0px);
-  }
-  .topbar .wrap { display: flex; align-items: center; gap: 10px; height: 52px; }
-  .topbar i { color: var(--accent); }
-  .topbar span { font-family: 'Cinzel', serif; font-weight: 700; font-size: .95rem; letter-spacing: .04em; color: var(--accent-strong); }
-
-  /* ---------- Canto compartido ---------- */
-  .shared { display: none; margin-top: 18px; }
-  .shared.on { display: block; }
-  .shared .box {
-    background: var(--surface); border: 1px solid var(--line);
-    border-radius: 18px; padding: 16px 18px;
-    display: flex; align-items: center; gap: 14px;
-  }
-  .shared .box > i { font-size: 1.4rem; color: var(--accent); }
-  .shared small { display: block; color: var(--text-dim); font-size: .75rem; }
-  .shared strong { display: block; color: var(--text); font-size: 1.05rem; font-weight: 600; }
-  .shared em { font-style: normal; color: var(--accent); font-size: .85rem; }
-
-  /* ---------- Cabecera de la app ---------- */
-  .head { display: flex; gap: 18px; align-items: center; padding: 22px 0 6px; }
-  .app-icon {
-    width: 92px; height: 92px; flex: none; border-radius: 22px; object-fit: cover;
-    background: var(--surface); border: 1px solid var(--line);
-    box-shadow: 0 6px 18px rgba(0,0,0,.35);
-  }
-  .head h1 {
-    font-family: 'Cinzel', serif; font-weight: 700;
-    font-size: 1.55rem; line-height: 1.15; letter-spacing: .02em;
-    color: var(--accent-strong); margin: 0 0 4px;
-  }
-  .dev { color: var(--accent); font-weight: 600; font-size: .95rem; margin: 0; }
-  .sub { color: var(--text-dim); font-size: .8rem; margin: 2px 0 0; }
-
-  /* ---------- Fila de datos ---------- */
-  .stats {
-    display: grid; grid-template-columns: repeat(4, 1fr);
-    margin: 20px 0 4px; padding: 14px 0;
-    border-top: 1px solid var(--line-soft); border-bottom: 1px solid var(--line-soft);
-  }
-  .stat { text-align: center; padding: 0 4px; border-left: 1px solid var(--line-soft); min-width: 0; }
-  .stat:first-child { border-left: 0; }
-  .stat .v { font-weight: 600; font-size: .98rem; color: var(--text); height: 26px; display: flex; align-items: center; justify-content: center; gap: 4px; white-space: nowrap; }
-  .stat .l { font-size: .72rem; color: var(--text-dim); margin-top: 3px; line-height: 1.25; }
-  .rating-badge {
-    display: inline-flex; align-items: center; justify-content: center;
-    width: 26px; height: 26px; border: 2px solid var(--accent-strong); border-radius: 6px;
-    font-size: .6rem; font-weight: 700; color: var(--accent-strong); letter-spacing: -.02em;
-  }
-  .skeleton { display: inline-block; width: 46px; height: 12px; border-radius: 6px; background: var(--surface-2); }
-
-  /* ---------- Botón ---------- */
-  .cta { padding: 16px 0 6px; }
-  a.btn {
-    display: flex; align-items: center; justify-content: center; gap: 10px;
-    width: 100%; padding: 15px;
-    background: var(--accent); color: #1F1915;
-    font-weight: 600; font-size: 1rem; text-decoration: none;
-    border-radius: 14px; letter-spacing: .01em;
-    transition: transform .15s ease, background .15s ease;
-  }
-  a.btn:active { transform: scale(.98); }
-  a.btn:focus-visible, button:focus-visible, .shot:focus-visible { outline: 2px solid var(--accent-strong); outline-offset: 3px; }
-  .cta-note { font-size: .74rem; color: var(--text-dim); margin: 10px 2px 0; line-height: 1.5; text-align: center; }
-
-  /* ---------- Capturas ---------- */
-  .shots {
-    display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x proximity;
-    padding: 18px 20px 10px; margin: 0 -20px; scrollbar-width: none;
-  }
-  .shots::-webkit-scrollbar { display: none; }
-  .shot {
-    flex: none; height: 300px; aspect-ratio: 9 / 16; scroll-snap-align: start;
-    border-radius: 14px; overflow: hidden; border: 1px solid var(--line);
-    background: var(--surface); padding: 0; cursor: zoom-in;
-  }
-  .shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
-
-  /* ---------- Secciones ---------- */
-  section.blk { padding: 22px 0 4px; }
-  .blk-head {
-    display: flex; align-items: center; justify-content: space-between;
-    width: 100%; background: none; border: 0; color: inherit; font: inherit;
-    padding: 0; text-align: left; cursor: default;
-  }
-  button.blk-head { cursor: pointer; }
-  .blk-head h2 { font-family: 'Cinzel', serif; font-size: 1.1rem; font-weight: 700; color: var(--accent-strong); margin: 0; letter-spacing: .02em; }
-  .blk-head .arrow {
-    width: 38px; height: 38px; border-radius: 50%; flex: none;
-    display: grid; place-items: center; color: var(--accent);
-    border: 1px solid var(--line); background: var(--surface);
-  }
-  .about-txt { color: var(--text); font-size: .93rem; line-height: 1.65; margin: 12px 0 0; }
-  .about-txt.dim { color: var(--text-dim); }
-
-  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
-  .chip {
-    padding: 7px 14px; border: 1px solid var(--line); border-radius: 999px;
-    font-size: .82rem; color: var(--text); background: var(--surface);
-  }
-
-  .nov { margin-top: 12px; }
-  .nov p { color: var(--text); font-size: .93rem; line-height: 1.65; margin: 0 0 8px; }
-  .nov ul { margin: 0 0 8px; padding-left: 20px; }
-  .nov li { color: var(--text); font-size: .93rem; line-height: 1.65; margin-bottom: 4px; }
-  .nov li::marker { color: var(--accent); }
-
-  .info { margin-top: 12px; background: var(--surface); border: 1px solid var(--line-soft); border-radius: 18px; padding: 4px 18px; }
-  .info .row { display: flex; justify-content: space-between; gap: 16px; padding: 13px 0; border-top: 1px solid var(--line-soft); font-size: .9rem; }
-  .info .row:first-child { border-top: 0; }
-  .info .k { color: var(--text-dim); }
-  .info .val { text-align: right; color: var(--text); word-break: break-word; }
-
-  footer { text-align: center; padding: 30px 20px 40px; color: var(--text-dim); font-size: .78rem; line-height: 1.7; }
-  footer a { color: var(--text-dim); }
-
-  /* ---------- Hoja "Acerca de esta app" ---------- */
-  .sheet {
-    position: fixed; inset: 0; z-index: 50; background: var(--bg);
-    transform: translateY(100%); visibility: hidden;
-    transition: transform .28s ease, visibility 0s linear .28s;
-    display: flex; flex-direction: column;
-  }
-  .sheet.open { transform: none; visibility: visible; transition: transform .28s ease; }
-  .sheet-bar {
-    display: flex; align-items: center; gap: 12px; flex: none;
-    padding: calc(env(safe-area-inset-top, 0px) + 10px) 16px 10px;
-    border-bottom: 1px solid var(--line-soft);
-  }
-  .sheet-bar button {
-    width: 40px; height: 40px; border-radius: 50%; border: 0; background: var(--surface);
-    color: var(--accent-strong); font-size: 1rem; cursor: pointer;
-  }
-  .sheet-bar span { font-family: 'Cinzel', serif; font-weight: 700; color: var(--accent-strong); }
-  .sheet-body { overflow-y: auto; flex: 1; padding: 8px 0 40px; -webkit-overflow-scrolling: touch; }
-  .sheet .wrap { padding-top: 6px; }
-  .sheet .eyebrow { font-family: 'Cinzel', serif; font-size: .68rem; letter-spacing: .16em; text-transform: uppercase; color: var(--text-dim); margin: 16px 0 8px; }
-  .sheet h1 { font-family: 'Cinzel', serif; font-size: 1.45rem; line-height: 1.25; color: var(--accent-strong); margin: 0 0 12px; }
-  .sheet .lead { color: var(--text-dim); font-size: .98rem; line-height: 1.65; margin: 0 0 8px; }
-  .sheet .staff { height: 30px; margin: 18px 0 4px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
-    background: repeating-linear-gradient(to bottom, transparent 0 9px, var(--line-soft) 9px 10px); }
-  .clause { padding: 20px 0 4px; }
-  .clause h2 { font-family: 'Cinzel', serif; font-size: 1.05rem; color: var(--accent-strong); margin: 0 0 10px; display: flex; align-items: center; gap: 10px; }
-  .clause h2 .ico { width: 30px; height: 30px; flex: none; border-radius: 50%; border: 1px solid var(--line); display: grid; place-items: center; color: var(--accent); font-size: .75rem; }
-  .clause p { font-size: .93rem; line-height: 1.7; color: var(--text); margin: 0 0 10px; }
-  .clause strong { color: var(--accent-strong); font-weight: 600; }
-  .grid-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-  .fcard { background: var(--surface); border: 1px solid var(--line-soft); border-radius: 14px; padding: 14px; }
-  .fcard i { color: var(--accent); font-size: 1.1rem; }
-  .fcard h4 { margin: 8px 0 4px; font-size: .88rem; color: var(--text); }
-  .fcard p { margin: 0; font-size: .78rem; line-height: 1.5; color: var(--text-dim); }
-  .contact-card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; margin-top: 8px; }
-  .contact-card h3 { margin: 0 0 10px; font-size: .95rem; color: var(--accent-strong); display: flex; gap: 8px; align-items: center; }
-  .contact-card ul { list-style: none; margin: 0; padding: 0; }
-  .contact-card li { display: flex; gap: 10px; align-items: baseline; font-size: .88rem; padding: 5px 0; word-break: break-word; }
-  .contact-card li i { color: var(--accent); width: 16px; text-align: center; flex: none; }
-
-  /* ---------- Visor de capturas ---------- */
-  .lb {
-    position: fixed; inset: 0; z-index: 100; background: #120E0B;
-    display: none; flex-direction: column;
-  }
-  .lb.open { display: flex; }
-  .lb-top {
-    position: absolute; top: 0; left: 0; right: 0; z-index: 2;
-    display: flex; justify-content: space-between; align-items: center;
-    padding: calc(env(safe-area-inset-top, 0px) + 10px) 14px 10px;
-    background: linear-gradient(to bottom, rgba(18,14,11,.85), transparent);
-  }
-  .lb-top button { width: 42px; height: 42px; border-radius: 50%; border: 0; background: rgba(54,43,36,.9); color: var(--accent-strong); font-size: 1.05rem; cursor: pointer; }
-  .lb-count { color: var(--text); font-size: .85rem; background: rgba(54,43,36,.9); padding: 6px 12px; border-radius: 999px; }
-  .lb-track { flex: 1; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
-  .lb-track::-webkit-scrollbar { display: none; }
-  .lb-slide { flex: none; width: 100%; height: 100%; scroll-snap-align: center; display: grid; place-items: center; padding: 56px 0 env(safe-area-inset-bottom, 0px); }
-  .lb-slide img { max-width: 100%; max-height: 100%; object-fit: contain; }
-
-  /* ---------- Información dentro de Acerca de ---------- */
-  .info button.row {
-    width: 100%; background: none; border: 0; border-top: 1px solid var(--line-soft);
-    color: inherit; font: inherit; font-size: .9rem; text-align: left; cursor: pointer; align-items: center;
-  }
-  .info button.row .val { display: flex; align-items: center; gap: 10px; color: var(--accent-strong); }
-  .info button.row .val i { color: var(--accent); font-size: .8rem; }
-  #permSheet { z-index: 60; }
-  .perm { display: flex; gap: 14px; padding: 16px 0; border-top: 1px solid var(--line-soft); }
-  .perm:first-of-type { border-top: 0; }
-  .perm .pi { width: 42px; height: 42px; flex: none; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); display: grid; place-items: center; color: var(--accent); }
-  .perm h4 { margin: 0 0 3px; font-size: .98rem; color: var(--accent-strong); }
-  .perm p { margin: 0; font-size: .86rem; line-height: 1.6; color: var(--text-dim); }
-  .perm-note { margin-top: 10px; font-size: .8rem; color: var(--text-dim); line-height: 1.6; }
-  .compat-status { display: flex; gap: 14px; align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; margin-bottom: 10px; }
-  .compat-status > i { font-size: 1.4rem; flex: none; }
-  .compat-status.ok > i { color: #9BC28A; }
-  .compat-status.bad > i { color: #D98B7A; }
-  .compat-status strong { display: block; color: var(--text); font-size: .95rem; font-weight: 600; }
-  .compat-status small { display: block; color: var(--text-dim); font-size: .78rem; line-height: 1.5; margin-top: 2px; }
-
-  @media (min-width: 640px) {
-    .shot { height: 380px; }
-    .head h1 { font-size: 1.8rem; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    .sheet, .sheet.open, a.btn { transition: none; }
-  }
-</style>
-</head>
-<body>
-
-<div class="topbar">
-  <div class="wrap"><i class="fa-solid fa-scroll"></i><span>Graduale Nostrum</span></div>
-</div>
-
-<main class="wrap">
-
-  <!-- Canto compartido (solo aparece si el enlace trae ?titulo=) -->
-  <div class="shared" id="shared">
-    <div class="box">
-      <i class="fa-solid fa-music"></i>
-      <div>
-        <small>Te han compartido un canto</small>
-        <strong id="sharedTitulo"></strong>
-        <em id="sharedTono"></em>
-      </div>
-    </div>
+<header class="site">
+  <div class="nav-wrap">
+     Graduale Nostrum <small>Coro San Francisco de Asís · Camoapa</small>
+    
   </div>
-
-  <!-- Cabecera -->
-  <div class="head">
-    <img class="app-icon" src="icon.svg" alt="Icono de Graduale Nostrum" width="92" height="92">
-    <div>
-      <h1>Graduale Nostrum</h1>
-      <p class="dev">Waljrg</p>
-      <p class="sub">Gratis · Sin publicidad</p>
-    </div>
+  <div class="hero">
+    <div class="eyebrow">Acerca de la aplicación</div>
+    <h1>Un cantoral digital para acompañar la liturgia</h1>
+    <p class="lead">Graduale Nostrum reúne el repertorio del Coro Parroquial San Francisco de Asís de Camoapa en una sola app: cantos, acordes, tonalidades y programaciones, siempre a la mano.</p>
   </div>
+  <div class="staff"></div>
+</header>
 
-  <!-- Datos -->
-  <div class="stats" role="list">
-    <div class="stat" role="listitem">
-      <div class="v" id="stDescargas"><span class="skeleton"></span></div>
-      <div class="l">Descargas</div>
-    </div>
-    <div class="stat" role="listitem">
-      <div class="v"><span class="rating-badge" aria-hidden="true">TP</span></div>
-      <div class="l">Apto para todo público<br>Católico</div>
-    </div>
-    <div class="stat" role="listitem">
-      <div class="v" id="stTamano"><span class="skeleton"></span></div>
-      <div class="l">Tamaño</div>
-    </div>
-    <div class="stat" role="listitem">
-      <div class="v" id="stVersion"><span class="skeleton"></span></div>
-      <div class="l">Versión</div>
-    </div>
-  </div>
+<main>
 
-  <!-- Botón -->
-  <div class="cta">
-    <a class="btn" id="btnInstalar" href="#"><i class="fa-solid fa-download"></i> Descargar</a>
-    <p class="cta-note">Si Android te avisa por instalar desde fuera de Play Store, permite la instalación desde este navegador. Si ya tienes la app y el enlace no abre directo, reinstálala una vez.</p>
-  </div>
+  <section class="clause">
+    <h2><span class="num"></span>¿Qué es Graduale Nostrum?</h2>
+    <p><strong>Graduale Nostrum</strong> es una aplicación gratuita, sin publicidad, creada originalmente para uso del <strong>Coro Parroquial San Francisco de Asís de Camoapa, Boaco (Nicaragua)</strong>, con el fin de organizar y facilitar el acceso al repertorio de cantos utilizados en la liturgia: letras, acordes, tonalidades y el orden de las celebraciones.</p>
+    <p>Aunque nació como una herramienta interna del coro, la aplicación está abierta a evolucionar hacia un público más amplio, manteniendo siempre su espíritu de servicio a la música litúrgica.</p>
+  </section>
 
-  <!-- Capturas -->
-  <div class="shots" id="shots" aria-label="Capturas de pantalla"></div>
-
-  <!-- Acerca de -->
-  <section class="blk">
-    <button class="blk-head" id="btnAcerca" aria-haspopup="dialog">
-      <h2>Acerca de esta app</h2>
-      <span class="arrow"><i class="fa-solid fa-arrow-right"></i></span>
-    </button>
-    <p class="about-txt">Graduale Nostrum reúne el repertorio del Coro Parroquial San Francisco de Asís de Camoapa en una sola app: cantos, acordes, tonalidades y programaciones, siempre a la mano.</p>
-    <p class="about-txt dim">Actualizada el <span id="abFecha">—</span></p>
-    <div class="chips" aria-label="Categorías">
-      <span class="chip">Católico</span>
-      <span class="chip">Coro</span>
-      <span class="chip">Litúrgicos</span>
-      <span class="chip">Misal</span>
+  <section class="clause">
+    <h2><span class="num"></span>Funcionalidades principales</h2>
+    <div class="grid-cards">
+      <div class="card"><h4>Catálogo de cantos</h4><p>Letras y acordes organizados por categoría, con búsqueda y filtros.</p></div>
+      <div class="card"><h4>Transposición de tono</h4><p>Cambia la tonalidad de cada canto y guarda tu tono personal.</p></div>
+      <div class="card"><h4>Programaciones</h4><p>Organiza el orden de cantos para cada celebración o ensayo.</p></div>
+      <div class="card"><h4>Exportación en PDF</h4><p>Genera y comparte hojas de canto o programaciones en PDF.</p></div>
+      <div class="card"><h4>Modo sin conexión</h4><p>El repertorio queda disponible en el dispositivo aunque no haya internet.</p></div>
+      <div class="card"><h4>Avisos y notificaciones</h4><p>Recibe avisos importantes del coro directamente en la app.</p></div>
+      <div class="card"><h4>Temas visuales</h4><p>Modo claro, oscuro, sepia y pergamino para leer con comodidad.</p></div>
+      <div class="card"><h4>Cuenta personal</h4><p>Inicio de sesión opcional para guardar preferencias y tonos.</p></div>
     </div>
   </section>
 
-  <!-- Novedades (texto del release en GitHub) -->
-  <section class="blk" id="secNovedades" hidden>
-    <div class="blk-head"><h2>Novedades</h2></div>
-    <p class="about-txt dim" id="novVersion"></p>
-    <div class="nov" id="novTxt"></div>
+  <section class="clause">
+    <h2><span class="num"></span>Costo y publicidad</h2>
+    <p>Graduale Nostrum es <strong>completamente gratuita</strong>. No contiene anuncios publicitarios, compras dentro de la aplicación ni modelos de suscripción. Fue desarrollada como un servicio para la comunidad parroquial y, en general, para todo público interesado en el canto litúrgico.</p>
   </section>
 
-  <!-- Información -->
-  <section class="blk">
-    <div class="blk-head"><h2>Información de la app</h2></div>
-    <div class="info">
-      <div class="row"><span class="k">Versión</span><span class="val" id="inVersion">—</span></div>
-      <div class="row"><span class="k">Actualizada el</span><span class="val" id="inFecha">—</span></div>
-      <div class="row"><span class="k">Tamaño</span><span class="val" id="inTamano">—</span></div>
-      <div class="row"><span class="k">Descargas</span><span class="val" id="inDescargas">—</span></div>
-      <div class="row"><span class="k">Clasificación</span><span class="val">Apto para todo público · Católico</span></div>
-      <div class="row"><span class="k">Desarrollador</span><span class="val">Waljrg<br><a href="mailto:Waljrg@gmail.com">Waljrg@gmail.com</a></span></div>
-      <div class="row"><span class="k">Política de privacidad</span><span class="val"><a href="https://waljrg.github.io/graduale-links/privacidad.html">Ver</a></span></div>
-      <div class="row"><span class="k">Términos de uso</span><span class="val"><a href="https://waljrg.github.io/graduale-links/terminos.html">Ver</a></span></div>
+  <section class="clause">
+    <h2><span class="num"></span>El coro</h2>
+    <p>Graduale Nostrum acompaña el servicio musical del <strong>Coro Parroquial San Francisco de Asís – Camoapa</strong>, cuya labor es animar la liturgia de la parroquia con canto y música.</p>
+    <div class="contact-card">
+      <h3> Coro Parroquial San Francisco de Asís – Camoapa</h3>
+      <ul>
+        <li> <a href="mailto:Corosfocamoapa@gmail.com">Corosfocamoapa@gmail.com</a></li>
+        <li> 8215 3417</li>
+        <li> <a href="https://www.facebook.com/Corosfocamoapa" target="_blank" rel="noopener">Facebook: Corosfocamoapa</a></li>
+        <li> <a href="https://www.tiktok.com/@Corosfocamoapa" target="_blank" rel="noopener">TikTok: Corosfocamoapa</a></li>
+      </ul>
     </div>
+  </section>
+
+  <section class="clause">
+    <h2><span class="num"></span>Desarrollador</h2>
+    <p>La aplicación es diseñada y mantenida de forma independiente por <strong>Walter Reyes</strong>, desarrollador autónomo radicado en Camoapa, Boaco, Nicaragua.</p>
+    <div class="contact-card">
+      <h3> Walter Reyes</h3>
+      <ul>
+        <li> <a href="mailto:walteriumsrl@gmail.com">walteriumsrl@gmail.com</a></li>
+        <li> +505 5764 1820</li>
+        <li> Camoapa, Boaco, Nicaragua</li>
+        <li> <a href="https://gradualenostrum.github.io/graduale-links/" target="_blank" rel="noopener">gradualenostrum.github.io/graduale-links</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="clause">
+    <h2><span class="num"></span>Documentos legales</h2>
+    <p>Antes de usar la aplicación, te invitamos a leer nuestra Política de Privacidad y nuestros Términos de Uso, donde se explica en detalle qué información se recopila y bajo qué condiciones se ofrece el servicio.</p>
   </section>
 
 </main>
 
-<footer>
-  © 2026 Graduale Nostrum · Coro Parroquial San Francisco de Asís, Camoapa<br>
-  Desarrollado por Waljrg ·
-  <a href="mailto:Waljrg@gmail.com">Waljrg@gmail.com</a><br>
-  <a href="https://waljrg.github.io/graduale-links/privacidad.html">Privacidad</a> · <a href="https://waljrg.github.io/graduale-links/terminos.html">Términos de uso</a>
+<footer class="site">
+  <div class="rule"></div>
+  <p>© 2026 Graduale Nostrum · Coro Parroquial San Francisco de Asís, Camoapa · Desarrollado por Walter Reyes<br>
+  Acerca de · Privacidad · Términos de uso</p>
 </footer>
 
-<!-- Hoja: Acerca de esta app (texto de acercade.html) -->
-<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
-  <div class="sheet-bar">
-    <button id="sheetClose" aria-label="Volver"><i class="fa-solid fa-arrow-left"></i></button>
-    <span id="sheetTitle">Acerca de esta app</span>
+
+<h2>Novedades</h2><p>Versión <span data-d="version">—</span></p><ul id="novedades"></ul>
+<h2>Más información</h2><p>Apta para todo público católico.</p>
+<h2>Información de la app</h2><dl>
+<div><dt>Versión</dt><dd data-d="version">—</dd></div><div><dt>Actualizada</dt><dd data-d="fecha">—</dd></div><div><dt>Descargas</dt><dd data-d="descargas">—</dd></div><div><dt>Tamaño</dt><dd data-d="peso">—</dd></div><div><dt>SO requerido</dt><dd>Android 8.0 o posterior</dd></div><div><dt>Ofrecida por</dt><dd>Walterium SRL</dd></div><div><dt>Fecha de lanzamiento</dt><dd data-d="lanzamiento">—</dd></div></dl>
+<details><summary>Permisos de la app: ver más</summary><ul><li>Acceso a internet y estado de la red</li><li>Micrófono, también en segundo plano, para grabar</li><li>Notificaciones y vibración</li><li>Mostrar sobre otras apps y avisos a pantalla completa</li><li>Iniciarse al encender el teléfono</li><li>ID de publicidad del dispositivo</li></ul></details>
+<h2>Compatibilidad con este dispositivo</h2><dl>
+<div><dt>Teléfono</dt><dd id="equipo">No disponible</dd></div><div><dt>Compatibilidad</dt><dd id="compat">Abrí esta página en tu teléfono</dd></div><div><dt>Versión de la app</dt><dd data-d="version">—</dd></div><div><dt>Tamaño</dt><dd data-d="peso">—</dd></div><div><dt>SO requerido</dt><dd>Android 8.0 o posterior</dd></div></dl></section>
+<section id="privacidad"><a class="volver" href="#inicio">← Volver</a>
+
+<header class="site">
+  <div class="nav-wrap">
+     Graduale Nostrum <small>Coro San Francisco de Asís · Camoapa</small>
+    
   </div>
-  <div class="sheet-body">
-    <div class="wrap">
-      <div class="eyebrow">Acerca de la aplicación</div>
-      <h1>Un cantoral digital para acompañar la liturgia</h1>
-      <p class="lead">Graduale Nostrum reúne el repertorio del Coro Parroquial San Francisco de Asís de Camoapa en una sola app: cantos, acordes, tonalidades y programaciones, siempre a la mano.</p>
-      <div class="staff"></div>
+  <div class="hero">
+    <div class="eyebrow">Documento legal</div>
+    <h1>Política de Privacidad</h1>
+    <p class="lead">Cómo recopilamos, usamos y protegemos tu información dentro de la aplicación Graduale Nostrum.</p>
+    <p class="meta">Última actualización: 28 de julio de 2026 · Aplicable a la app móvil y al sitio web asociado</p>
+  </div>
+  <div class="staff"></div>
+</header>
 
-      <section class="clause">
-        <h2><span class="ico"><i class="fa-solid fa-book-open"></i></span>¿Qué es Graduale Nostrum?</h2>
-        <p><strong>Graduale Nostrum</strong> es una aplicación gratuita, sin publicidad, creada originalmente para uso del <strong>Coro Parroquial San Francisco de Asís de Camoapa, Boaco (Nicaragua)</strong>, con el fin de organizar y facilitar el acceso al repertorio de cantos utilizados en la liturgia: letras, acordes, tonalidades y el orden de las celebraciones.</p>
-        <p>Aunque nació como una herramienta interna del coro, la aplicación está abierta a evolucionar hacia un público más amplio, manteniendo siempre su espíritu de servicio a la música litúrgica.</p>
-      </section>
+<main>
 
-      <section class="clause">
-        <h2><span class="ico"><i class="fa-solid fa-music"></i></span>Funcionalidades principales</h2>
-        <div class="grid-cards">
-          <div class="fcard"><i class="fa-solid fa-book-bible"></i><h4>Catálogo de cantos</h4><p>Letras y acordes organizados por categoría, con búsqueda y filtros.</p></div>
-          <div class="fcard"><i class="fa-solid fa-sliders"></i><h4>Transposición de tono</h4><p>Cambia la tonalidad de cada canto y guarda tu tono personal.</p></div>
-          <div class="fcard"><i class="fa-solid fa-calendar-days"></i><h4>Programaciones</h4><p>Organiza el orden de cantos para cada celebración o ensayo.</p></div>
-          <div class="fcard"><i class="fa-solid fa-file-pdf"></i><h4>Exportación en PDF</h4><p>Genera y comparte hojas de canto o programaciones en PDF.</p></div>
-          <div class="fcard"><i class="fa-solid fa-wifi"></i><h4>Modo sin conexión</h4><p>El repertorio queda disponible en el dispositivo aunque no haya internet.</p></div>
-          <div class="fcard"><i class="fa-solid fa-bell"></i><h4>Avisos y notificaciones</h4><p>Recibe avisos importantes del coro directamente en la app.</p></div>
-          <div class="fcard"><i class="fa-solid fa-palette"></i><h4>Temas visuales</h4><p>Modo claro, oscuro, sepia y pergamino para leer con comodidad.</p></div>
-          <div class="fcard"><i class="fa-solid fa-user-shield"></i><h4>Cuenta personal</h4><p>Inicio de sesión opcional para guardar preferencias y tonos.</p></div>
-        </div>
-      </section>
+  <div class="toc">
+    <p>Contenido</p>
+    <ol>
+      <li><a href="#s1">Introducción</a></li>
+      <li><a href="#s2">Responsable del tratamiento</a></li>
+      <li><a href="#s3">Datos que recopilamos</a></li>
+      <li><a href="#s4">Finalidad del tratamiento</a></li>
+      <li><a href="#s5">Base legal</a></li>
+      <li><a href="#s6">Con quién compartimos los datos</a></li>
+      <li><a href="#s7">Transferencia internacional</a></li>
+      <li><a href="#s8">Conservación de los datos</a></li>
+      <li><a href="#s9">Seguridad de la información</a></li>
+      <li><a href="#s10">Tus derechos</a></li>
+      <li><a href="#s11">Menores de edad</a></li>
+      <li><a href="#s12">Notificaciones push</a></li>
+      <li><a href="#s13">Permisos del dispositivo</a></li>
+      <li><a href="#s14">Enlaces y redes de terceros</a></li>
+      <li><a href="#s15">Cambios a esta política</a></li>
+      <li><a href="#s16">Contacto</a></li>
+    </ol>
+  </div>
 
-      <section class="clause">
-        <h2><span class="ico"><i class="fa-solid fa-tag"></i></span>Costo y publicidad</h2>
-        <p>Graduale Nostrum es <strong>completamente gratuita</strong>. No contiene anuncios publicitarios, compras dentro de la aplicación ni modelos de suscripción. Fue desarrollada como un servicio para la comunidad parroquial y, en general, para todo público interesado en el canto litúrgico.</p>
-      </section>
+  <section class="clause" id="s1">
+    <h2><span class="num">1</span>Introducción</h2>
+    <p>Esta Política de Privacidad describe cómo <strong>Graduale Nostrum</strong> ("la aplicación", "la app", "el Servicio") recopila, utiliza, almacena y protege la información de las personas que la usan ("el usuario", "tú"). Al descargar, instalar o utilizar la aplicación, aceptas las prácticas descritas en este documento.</p>
+    <p>Graduale Nostrum es una aplicación gratuita, sin publicidad, desarrollada originalmente para el Coro Parroquial San Francisco de Asís de Camoapa (Boaco, Nicaragua), y disponible al público en general.</p>
+  </section>
 
-      <section class="clause">
-        <h2><span class="ico"><i class="fa-solid fa-church"></i></span>El coro</h2>
-        <p>Graduale Nostrum acompaña el servicio musical del <strong>Coro Parroquial San Francisco de Asís – Camoapa</strong>, cuya labor es animar la liturgia de la parroquia con canto y música.</p>
-        <div class="contact-card">
-          <h3><i class="fa-solid fa-people-group"></i> Coro Parroquial San Francisco de Asís – Camoapa</h3>
-          <ul>
-            <li><i class="fa-solid fa-envelope"></i> <a href="mailto:Corosfocamoapa@gmail.com">Corosfocamoapa@gmail.com</a></li>
-            <li><i class="fa-solid fa-phone"></i> <a href="tel:+50582153417">8215 3417</a></li>
-            <li><i class="fa-brands fa-facebook"></i> <a href="https://www.facebook.com/Corosfocamoapa" target="_blank" rel="noopener">Facebook: Corosfocamoapa</a></li>
-            <li><i class="fa-brands fa-tiktok"></i> <a href="https://www.tiktok.com/@Corosfocamoapa" target="_blank" rel="noopener">TikTok: Corosfocamoapa</a></li>
-          </ul>
-        </div>
-      </section>
+  <section class="clause" id="s2">
+    <h2><span class="num">2</span>Responsable del tratamiento</h2>
+    <p>El responsable del tratamiento de los datos personales recopilados a través de la aplicación es:</p>
+    <table class="data-table">
+      <tr><th>Titular</th><td>Walter Reyes, persona natural (desarrollador autónomo)</td></tr>
+      <tr><th>Domicilio</th><td>Camoapa, Boaco, Nicaragua</td></tr>
+      <tr><th>Correo de contacto</th><td><a href="mailto:walteriumsrl@gmail.com">walteriumsrl@gmail.com</a></td></tr>
+      <tr><th>Teléfono</th><td>+505 5764 1820</td></tr>
+      <tr><th>Sitio web</th><td><a href="https://gradualenostrum.github.io/graduale-links/" target="_blank" rel="noopener">gradualenostrum.github.io/graduale-links</a></td></tr>
+    </table>
+    <p>Para asuntos relacionados específicamente con el contenido litúrgico o el uso interno del coro, también puedes contactar a: <a href="mailto:Corosfocamoapa@gmail.com">Corosfocamoapa@gmail.com</a> (Coro Parroquial San Francisco de Asís – Camoapa).</p>
+  </section>
 
-      <section class="clause">
-        <h2><span class="ico"><i class="fa-solid fa-code"></i></span>Desarrollador</h2>
-        <p>La aplicación es diseñada y mantenida de forma independiente por <strong>Walter Reyes</strong>, desarrollador autónomo radicado en Camoapa, Boaco, Nicaragua.</p>
-        <div class="contact-card">
-          <h3><i class="fa-solid fa-user"></i> Walter Reyes</h3>
-          <ul>
-            <li><i class="fa-solid fa-envelope"></i> <a href="mailto:Waljrg@gmail.com">Waljrg@gmail.com</a></li>
-            <li><i class="fa-solid fa-phone"></i> <a href="tel:+50557641820">+505 5764 1820</a></li>
-            <li><i class="fa-solid fa-location-dot"></i> Camoapa, Boaco, Nicaragua</li>
-            <li><i class="fa-solid fa-globe"></i> <a href="https://waljrg.github.io/Corosfocamoapa/" target="_blank" rel="noopener">waljrg.github.io/Corosfocamoapa</a></li>
-          </ul>
-        </div>
-      </section>
+  <section class="clause" id="s3">
+    <h2><span class="num">3</span>Datos que recopilamos</h2>
 
-      <section class="clause">
-        <h2><span class="ico"><i class="fa-solid fa-scale-balanced"></i></span>Documentos legales</h2>
-        <p>Antes de usar la aplicación, te invitamos a leer nuestra <a href="https://waljrg.github.io/graduale-links/privacidad.html">Política de Privacidad</a> y nuestros <a href="https://waljrg.github.io/graduale-links/terminos.html">Términos de Uso</a>, donde se explica en detalle qué información se recopila y bajo qué condiciones se ofrece el servicio.</p>
-      </section>
+    <h3>3.1 Datos que proporcionas al crear una cuenta</h3>
+    <p>La creación de cuenta es opcional. Puedes usar el catálogo de cantos sin registrarte. Si decides iniciar sesión (con correo y contraseña, con Google o con Facebook), recopilamos:</p>
+    <ul>
+      <li>Correo electrónico</li>
+      <li>Nombre y apellido</li>
+      <li>Género (si eliges completarlo en tu perfil)</li>
+      <li>Fotografía de perfil, únicamente si eliges subir una desde tu galería o cámara</li>
+      <li>Contraseña (almacenada de forma cifrada por nuestro proveedor de autenticación; nunca la vemos en texto plano)</li>
+    </ul>
 
-      <section class="clause">
-        <h2><span class="ico"><i class="fa-solid fa-circle-info"></i></span>Información de la app</h2>
-        <div class="info">
-          <div class="row"><span class="k">Versión</span><span class="val" id="sInVersion">—</span></div>
-          <div class="row"><span class="k">Actualizada el</span><span class="val" id="sInFecha">—</span></div>
-          <div class="row"><span class="k">Fecha de lanzamiento</span><span class="val">7 jun 2026</span></div>
-          <div class="row"><span class="k">Tamaño</span><span class="val" id="sInTamano">—</span></div>
-          <div class="row"><span class="k">Descargas</span><span class="val" id="sInDescargas">—</span></div>
-          <div class="row"><span class="k">Clasificación</span><span class="val">Apto para todo público · Católico</span></div>
-          <div class="row"><span class="k">Categorías</span><span class="val">Católico, Coro, Litúrgicos, Misal</span></div>
-          <div class="row"><span class="k">Desarrollador</span><span class="val">Waljrg<br><a href="mailto:Waljrg@gmail.com">Waljrg@gmail.com</a></span></div>
-          <button class="row" id="btnPermisos" type="button" aria-haspopup="dialog"><span class="k">Permisos de la app</span><span class="val">Ver <i class="fa-solid fa-chevron-right"></i></span></button>
-          <div class="row"><span class="k">Política de privacidad</span><span class="val"><a href="https://waljrg.github.io/graduale-links/privacidad.html">Ver</a></span></div>
-          <div class="row"><span class="k">Términos de uso</span><span class="val"><a href="https://waljrg.github.io/graduale-links/terminos.html">Ver</a></span></div>
-        </div>
-      </section>
+    <h3>3.2 Datos de uso dentro de la aplicación</h3>
+    <ul>
+      <li>Tonalidad personal guardada por canto (tu "tono" preferido)</li>
+      <li>Cantos marcados como favoritos</li>
+      <li>Programaciones o listas de cantos que creas u organizas</li>
+      <li>Preferencias de la app: tema visual, tamaño de letra, tipografía y si se muestran acordes</li>
+      <li>Rol dentro de la aplicación (usuario estándar o administrador del coro)</li>
+    </ul>
 
-      <section class="clause" id="compatSec" hidden>
-        <h2><span class="ico"><i class="fa-solid fa-mobile-screen"></i></span>Compatibilidad</h2>
-        <div class="compat-status" id="compatStatus"></div>
-        <div class="info" id="compatRows"></div>
-      </section>
+    <h3>3.3 Datos técnicos y del dispositivo</h3>
+    <ul>
+      <li>Identificador de notificaciones push (token de Firebase Cloud Messaging), si aceptas recibir avisos</li>
+      <li>Información almacenada localmente en tu dispositivo (caché del catálogo de cantos para uso sin conexión, preferencias, tono personal por canto)</li>
+      <li>Archivos que la app guarda en tu dispositivo cuando exportas o descargas un PDF, en la carpeta de documentos correspondiente</li>
+    </ul>
+
+    <h3>3.4 Datos que no recopilamos</h3>
+    <p>Graduale Nostrum no recopila tu ubicación geográfica, no accede a tus contactos, no graba audio ni video sin tu acción explícita, y no incluye rastreadores de publicidad ni vende información a terceros con fines comerciales.</p>
+  </section>
+
+  <section class="clause" id="s4">
+    <h2><span class="num">4</span>Finalidad del tratamiento</h2>
+    <p>Usamos la información recopilada para:</p>
+    <ul>
+      <li>Crear y gestionar tu cuenta y tu perfil dentro de la app</li>
+      <li>Sincronizar tus preferencias, tonos personales y favoritos entre sesiones</li>
+      <li>Permitir que los administradores del coro organicen el repertorio y las programaciones</li>
+      <li>Enviarte notificaciones y avisos relevantes del coro, cuando lo autorices</li>
+      <li>Mantener disponible el catálogo de cantos sin conexión a internet</li>
+      <li>Diagnosticar errores técnicos y mejorar el funcionamiento de la app</li>
+    </ul>
+    <p>No utilizamos tus datos para fines publicitarios ni los usamos para elaborar perfiles con fines comerciales.</p>
+  </section>
+
+  <section class="clause" id="s5">
+    <h2><span class="num">5</span>Base legal</h2>
+    <p>El tratamiento de tus datos se basa en tu <strong>consentimiento</strong>, otorgado al crear una cuenta, iniciar sesión o aceptar recibir notificaciones, así como en la necesidad de tratar ciertos datos para poder <strong>prestarte el servicio</strong> que solicitas (por ejemplo, guardar tu tono personal o tus programaciones).</p>
+  </section>
+
+  <section class="clause" id="s6">
+    <h2><span class="num">6</span>Con quién compartimos los datos</h2>
+    <p>No vendemos ni alquilamos tu información personal. Para operar la aplicación, nos apoyamos en los siguientes proveedores tecnológicos ("encargados del tratamiento"), quienes procesan datos en nuestro nombre bajo sus propias políticas de seguridad:</p>
+    <table class="data-table">
+      <tr><th>Proveedor</th><th>Servicio</th><th>Datos involucrados</th></tr>
+      <tr><td>Google Firebase (Google LLC)</td><td>Autenticación de cuenta, base de datos (Firestore) y notificaciones push</td><td>Correo, nombre, contraseña cifrada, datos de perfil, token de notificaciones</td></tr>
+      <tr><td>Google Sign-In / Facebook Login</td><td>Inicio de sesión con terceros (opcional)</td><td>Correo y nombre asociados a tu cuenta de Google o Facebook</td></tr>
+      <tr><td>Supabase</td><td>Almacenamiento de archivos (imágenes y documentos del repertorio)</td><td>Archivos subidos por administradores; no incluye datos personales de usuarios estándar</td></tr>
+      <tr><td>GitHub Pages</td><td>Alojamiento de este sitio web y de la documentación de la app</td><td>Datos técnicos estándar de navegación (sin cookies propias)</td></tr>
+    </table>
+    <p>También podríamos divulgar información si así lo exige la ley, una autoridad competente, o para proteger los derechos, la seguridad o la propiedad de la aplicación, del coro o de sus usuarios.</p>
+  </section>
+
+  <section class="clause" id="s7">
+    <h2><span class="num">7</span>Transferencia internacional de datos</h2>
+    <p>Los proveedores mencionados en la sección anterior (Google Firebase, Supabase) operan infraestructura en servidores ubicados fuera de Nicaragua. Al usar la aplicación, tus datos pueden ser almacenados y procesados en otros países, siempre bajo los estándares de seguridad de dichos proveedores.</p>
+  </section>
+
+  <section class="clause" id="s8">
+    <h2><span class="num">8</span>Conservación de los datos</h2>
+    <ul>
+      <li>Los datos de tu cuenta se conservan mientras la cuenta permanezca activa.</li>
+      <li>Si eliminas tu cuenta desde la propia app, tu información de perfil se elimina de nuestros sistemas, salvo aquella que debamos conservar por obligación legal o para resolver disputas.</li>
+      <li>Los datos almacenados únicamente en tu dispositivo (caché sin conexión, preferencias locales) permanecen allí hasta que borres los datos de la app o la desinstales.</li>
+      <li>El catálogo de cantos y las programaciones del coro se conservan de forma indefinida como parte del repertorio institucional, salvo que un administrador los elimine.</li>
+    </ul>
+  </section>
+
+  <section class="clause" id="s9">
+    <h2><span class="num">9</span>Seguridad de la información</h2>
+    <p>Aplicamos medidas razonables para proteger tu información, incluyendo transmisión cifrada (HTTPS/TLS), autenticación gestionada por proveedores especializados (Firebase Authentication) y control de acceso por roles (solo los administradores designados pueden editar el repertorio o gestionar otros administradores).</p>
+    <div class="callout">&nbsp; Ningún sistema es completamente infalible. Aunque trabajamos para proteger tu información, no podemos garantizar seguridad absoluta frente a accesos no autorizados.</div>
+  </section>
+
+  <section class="clause" id="s10">
+    <h2><span class="num">10</span>Tus derechos</h2>
+    <p>Como usuario, tienes derecho a:</p>
+    <ul>
+      <li><strong>Acceder</strong> a los datos personales que tenemos sobre ti.</li>
+      <li><strong>Rectificar</strong> datos inexactos o desactualizados, editando tu perfil dentro de la app.</li>
+      <li><strong>Eliminar</strong> tu cuenta y los datos asociados a ella, desde la opción disponible en Ajustes de cuenta dentro de la app, o solicitándolo por correo.</li>
+      <li><strong>Oponerte</strong> al envío de notificaciones push, desactivándolas desde los permisos de tu dispositivo o los ajustes de la app.</li>
+      <li><strong>Retirar tu consentimiento</strong> en cualquier momento, sin que ello afecte la licitud del tratamiento previo.</li>
+    </ul>
+    <p>Para ejercer cualquiera de estos derechos, escríbenos a <a href="mailto:walteriumsrl@gmail.com">walteriumsrl@gmail.com</a> indicando tu nombre y el correo asociado a tu cuenta. Responderemos en un plazo razonable.</p>
+  </section>
+
+  <section class="clause" id="s11">
+    <h2><span class="num">11</span>Menores de edad</h2>
+    <p>Graduale Nostrum está dirigida al público en general, incluyendo integrantes del coro que pueden ser menores de edad. La aplicación no impone una restricción de edad para su uso.</p>
+    <p>Si un menor de edad crea una cuenta o utiliza funciones que impliquen el tratamiento de datos personales (registro, foto de perfil, notificaciones), <strong>recomendamos el acompañamiento de un padre, madre o tutor legal</strong>. Si eres padre, madre o tutor y deseas revisar, corregir o eliminar la información de un menor a tu cargo, contáctanos en <a href="mailto:walteriumsrl@gmail.com">walteriumsrl@gmail.com</a>; atenderemos la solicitud con prioridad.</p>
+  </section>
+
+  <section class="clause" id="s12">
+    <h2><span class="num">12</span>Notificaciones push</h2>
+    <p>Si aceptas recibir notificaciones, la app registra un identificador de dispositivo (token) a través de Firebase Cloud Messaging, usado exclusivamente para enviarte avisos del coro (por ejemplo, cambios de horario o anuncios importantes). Puedes desactivarlas en cualquier momento desde los ajustes de notificaciones de tu dispositivo.</p>
+  </section>
+
+  <section class="clause" id="s13">
+    <h2><span class="num">13</span>Permisos del dispositivo</h2>
+    <p>Dependiendo de las funciones que uses, la app puede solicitar los siguientes permisos:</p>
+    <ul>
+      <li><strong>Almacenamiento / archivos:</strong> para guardar y compartir hojas de canto o programaciones exportadas en PDF.</li>
+      <li><strong>Galería o cámara:</strong> únicamente si eliges subir una foto de perfil.</li>
+      <li><strong>Notificaciones:</strong> para mostrarte avisos del coro.</li>
+    </ul>
+    <p>Todos estos permisos son solicitados en el momento en que intentas usar la función correspondiente, y puedes denegarlos sin que ello impida el uso general de la app.</p>
+  </section>
+
+  <section class="clause" id="s14">
+    <h2><span class="num">14</span>Enlaces y redes de terceros</h2>
+    <p>La app y este sitio pueden incluir enlaces a redes sociales del coro (Facebook, TikTok). Estas plataformas tienen sus propias políticas de privacidad, ajenas a Graduale Nostrum, por lo que te recomendamos revisarlas si decides visitarlas.</p>
+  </section>
+
+  <section class="clause" id="s15">
+    <h2><span class="num">15</span>Cambios a esta política</h2>
+    <p>Podemos actualizar esta Política de Privacidad periódicamente para reflejar mejoras o cambios en la aplicación. Publicaremos cualquier cambio en esta misma página, indicando la fecha de la última actualización. Te recomendamos revisarla ocasionalmente.</p>
+  </section>
+
+  <section class="clause" id="s16">
+    <h2><span class="num">16</span>Contacto</h2>
+    <p>Si tienes dudas, comentarios o deseas ejercer tus derechos sobre tus datos personales, contáctanos:</p>
+    <div class="contact-card">
+      <h3> Walter Reyes — Titular de la aplicación</h3>
+      <ul>
+        <li> <a href="mailto:walteriumsrl@gmail.com">walteriumsrl@gmail.com</a></li>
+        <li> +505 5764 1820</li>
+        <li> Camoapa, Boaco, Nicaragua</li>
+      </ul>
     </div>
-  </div>
-</div>
+  </section>
 
-<!-- Hoja: Permisos de la app -->
-<div class="sheet" id="permSheet" role="dialog" aria-modal="true" aria-labelledby="permTitle">
-  <div class="sheet-bar">
-    <button id="permClose" aria-label="Volver"><i class="fa-solid fa-arrow-left"></i></button>
-    <span id="permTitle">Permisos de la app</span>
-  </div>
-  <div class="sheet-body">
-    <div class="wrap">
-      <p class="lead" style="margin-top:14px">Graduale Nostrum puede solicitar estos permisos en tu dispositivo:</p>
-      <div class="perm">
-        <div class="pi"><i class="fa-solid fa-microphone"></i></div>
-        <div><h4>Micrófono</h4><p>Para el botón CORO, que sigue la letra del canto en vivo mediante reconocimiento de voz.</p></div>
-      </div>
-      <div class="perm">
-        <div class="pi"><i class="fa-solid fa-bell"></i></div>
-        <div><h4>Notificaciones</h4><p>Para recibir avisos del coro y de nuevos cantos.</p></div>
-      </div>
-      <div class="perm">
-        <div class="pi"><i class="fa-solid fa-folder-open"></i></div>
-        <div><h4>Almacenamiento</h4><p>Para guardar en tu dispositivo los archivos que exportas (PDF, imágenes, ZIP, JSON).</p></div>
-      </div>
-      <p class="perm-note">Puedes cambiar estos permisos en cualquier momento desde los Ajustes de Android.</p>
-    </div>
-  </div>
-</div>
+<section class="clause"><h2>Aplicación para Android</h2>
+<p><b>Micrófono:</b> se usa solo cuando usted pulsa Grabar. Mientras graba, una notificación permanece visible, incluso si sale de la app.</p>
+<p><b>Grabaciones:</b> se guardan en su teléfono, en Documentos/Gradualenostrum/Ensayos. No se envían a ningún servidor; solo salen del teléfono si usted las comparte. Puede eliminarlas desde «Mis ensayos».</p>
+<p><b>Otros datos en el teléfono:</b> favoritos, ajustes, marcas y audios descargados.</p>
+<p><b>Conexión:</b> la app usa servicios de Google (inicio de sesión y base de datos) para la cuenta, los cantos y los dibujos del Director, descarga audios y consulta en GitHub Pages si hay una versión nueva.</p></section></main>
 
-<!-- Visor de capturas -->
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Capturas de pantalla">
-  <div class="lb-top">
-    <span class="lb-count" id="lbCount"></span>
-    <button id="lbClose" aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></button>
-  </div>
-  <div class="lb-track" id="lbTrack"></div>
-</div>
+<footer class="site">
+  <div class="rule"></div>
+  <p>© 2026 Graduale Nostrum · Coro Parroquial San Francisco de Asís, Camoapa · Desarrollado por Walter Reyes<br>
+  Acerca de · Privacidad · Términos de uso</p>
+</footer>
 
-<script>
-  // ===== CONFIGURA AQUÍ =====
-  const APK_URL  = "https://github.com/Waljrg/graduale-links/releases/latest/download/Gradualenostrum.apk";
-  const REPO     = "Waljrg/graduale-links";   // repo público donde se publican los releases
-  const CAPTURAS = 7;                          // f1.jpg … f7.jpg
-  const VERSION_JSON = "../version.json";      // version.json en la raíz del repo (esta página está en /canto/)
-  const MIN_ANDROID = 6;                       // versión mínima de Android que soporta la app
-  const MIN_ANDROID_TXT = "6.0";
-  // ===========================
-
-  const $ = id => document.getElementById(id);
-  $('btnInstalar').href = APK_URL;
-
-  /* ---------- Canto compartido ---------- */
-  const params = new URLSearchParams(window.location.search);
-  const safeDecode = s => { try { return decodeURIComponent(s); } catch (e) { return s; } };
-  const titulo = params.get('titulo');
-  const tono = params.get('tono');
-  if (titulo) {
-    $('sharedTitulo').textContent = safeDecode(titulo);
-    if (tono) $('sharedTono').textContent = 'Tono: ' + safeDecode(tono);
-    $('shared').classList.add('on');
-  }
-
-  /* ---------- Capturas ---------- */
-  const shotsEl = $('shots');
-  for (let i = 1; i <= CAPTURAS; i++) {
-    const b = document.createElement('button');
-    b.className = 'shot';
-    b.setAttribute('aria-label', 'Abrir captura ' + i);
-    const img = new Image();
-    img.src = 'f' + i + '.jpg';
-    img.alt = 'Captura ' + i + ' de Graduale Nostrum';
-    img.loading = 'lazy';
-    img.onerror = () => b.remove();
-    b.appendChild(img);
-    shotsEl.appendChild(b);
-  }
-  shotsEl.addEventListener('click', e => {
-    const b = e.target.closest('.shot');
-    if (!b) return;
-    abrirVisor([...shotsEl.querySelectorAll('.shot')].indexOf(b));
-  });
-
-  /* ---------- Capas (visor, Acerca de, Permisos) con botón atrás ---------- */
-  const capas = [];
-  const mapaCapas = { sheet: $('sheet'), perm: $('permSheet'), lb: $('lb') };
-  function sincronizar() { document.body.style.overflow = capas.length ? 'hidden' : ''; }
-  function abrirCapa(n) {
-    if (capas.includes(n)) return;
-    mapaCapas[n].classList.add('open');
-    capas.push(n);
-    history.pushState({ capa: n }, '');
-    sincronizar();
-  }
-  function cerrarCapaSuperior() {
-    const n = capas.pop();
-    if (!n) return;
-    mapaCapas[n].classList.remove('open');
-    sincronizar();
-  }
-  function volver() { if (capas.length) history.back(); }
-  window.addEventListener('popstate', cerrarCapaSuperior);
-
-  /* ---------- Visor pantalla completa ---------- */
-  const lb = $('lb'), lbTrack = $('lbTrack'), lbCount = $('lbCount');
-
-  function abrirVisor(idx) {
-    const imgs = [...shotsEl.querySelectorAll('.shot img')];
-    lbTrack.innerHTML = '';
-    imgs.forEach(im => {
-      const s = document.createElement('div');
-      s.className = 'lb-slide';
-      const c = new Image();
-      c.src = im.src; c.alt = im.alt;
-      s.appendChild(c);
-      lbTrack.appendChild(s);
-    });
-    abrirCapa('lb');
-    lbTrack.scrollLeft = idx * lbTrack.clientWidth;
-    actualizarContador();
-  }
-  function actualizarContador() {
-    const n = lbTrack.children.length;
-    const i = Math.round(lbTrack.scrollLeft / (lbTrack.clientWidth || 1));
-    lbCount.textContent = (i + 1) + ' / ' + n;
-  }
-  lbTrack.addEventListener('scroll', actualizarContador, { passive: true });
-  $('lbClose').addEventListener('click', volver);
-
-  /* ---------- Acerca de esta app y Permisos (hojas internas) ---------- */
-  $('btnAcerca').addEventListener('click', () => {
-    abrirCapa('sheet');
-    mapaCapas.sheet.querySelector('.sheet-body').scrollTop = 0;
-  });
-  $('sheetClose').addEventListener('click', volver);
-  $('btnPermisos').addEventListener('click', () => {
-    abrirCapa('perm');
-    mapaCapas.perm.querySelector('.sheet-body').scrollTop = 0;
-  });
-  $('permClose').addEventListener('click', volver);
-
-  document.addEventListener('keydown', e => {
-    if (e.key === 'Escape') volver();
-    if (capas[capas.length - 1] === 'lb' && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) {
-      lbTrack.scrollBy({ left: (e.key === 'ArrowRight' ? 1 : -1) * lbTrack.clientWidth, behavior: 'smooth' });
-    }
-  });
-
-  /* ---------- Datos reales desde GitHub Releases ---------- */
-  const MESES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
-  function fmtFecha(iso) {
-    const d = new Date(iso);
-    return d.getDate() + ' de ' + MESES[d.getMonth()] + ' de ' + d.getFullYear();
-  }
-  function fmtTamano(bytes) {
-    const mb = bytes / (1024 * 1024);
-    return (mb >= 10 ? Math.round(mb) : mb.toFixed(1)).toString().replace('.', ',') + ' MB';
-  }
-  // Número exacto de descargas (suma de todos los APK publicados), con separador de miles
-  function fmtDescargas(n) {
-    return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
-  }
-  // Busca la versión (ej. 2.7.1) en el título del release, el tag, el nombre del APK o las notas
-  function extraerVersion(rel, apk) {
-    const sem = /\d+\.\d+(?:\.\d+)*/;
-    const fuentes = [rel.name, rel.tag_name, apk && apk.name];
-    for (const f of fuentes) { const m = (f || '').match(sem); if (m) return m[0]; }
-    const mb = (rel.body || '').match(/(?:versi[oó]n|version|v)\s*(\d+\.\d+(?:\.\d+)*)/i);
-    if (mb) return mb[1];
-    return (rel.tag_name || rel.name || '—').replace(/^v/i, '');
-  }
-  function pintarNovedades(body, version) {
-    const t = (body || '').replace(/\r/g, '').trim();
-    const sec = $('secNovedades'), cont = $('novTxt');
-    cont.innerHTML = '';
-    if (!t) { sec.hidden = true; return; }
-    const limpiar = x => x.replace(/^#+\s*/, '').replace(/\*\*(.*?)\*\*/g, '$1');
-    let ul = null;
-    t.split('\n').forEach(l => {
-      l = l.trim();
-      if (!l) { ul = null; return; }
-      const m = l.match(/^[-*•]\s+(.*)/);
-      if (m) {
-        if (!ul) { ul = document.createElement('ul'); cont.appendChild(ul); }
-        const li = document.createElement('li'); li.textContent = limpiar(m[1]); ul.appendChild(li);
-      } else {
-        ul = null;
-        const p = document.createElement('p'); p.textContent = limpiar(l); cont.appendChild(p);
-      }
-    });
-    $('novVersion').textContent = 'Versión ' + version;
-    sec.hidden = false;
-  }
-  let datosActuales = null;
-  function pintar(d) {
-    datosActuales = d;
-    const v = x => x || '—';
-    $('stDescargas').textContent = v(d.descargas);
-    $('stTamano').textContent = v(d.tamano);
-    $('stVersion').textContent = v(d.version);
-    $('inVersion').textContent = v(d.version);
-    $('inFecha').textContent = v(d.fecha);
-    $('abFecha').textContent = v(d.fecha);
-    $('inTamano').textContent = v(d.tamano);
-    $('inDescargas').textContent = v(d.descargas);
-    $('sInVersion').textContent = v(d.version);
-    $('sInFecha').textContent = v(d.fecha);
-    $('sInTamano').textContent = v(d.tamano);
-    $('sInDescargas').textContent = v(d.descargas);
-    pintarNovedades(d.novedades, d.version || '—');
-    renderCompat();
-  }
-  function sinDatos() {
-    ['stDescargas','stTamano','stVersion'].forEach(id => $(id).textContent = '—');
-  }
-
-  // Caché local para mostrar datos al instante y como respaldo si la API falla o hay límite de peticiones
-  const CK = 'gn_release_v3';
-  let cache = null;
-  try { cache = JSON.parse(localStorage.getItem(CK)); if (cache) pintar(cache); } catch (e) {}
-
-  const leerRelease = () => fetch('https://api.github.com/repos/' + REPO + '/releases?per_page=100')
-    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(rels => {
-      const pub = rels.filter(r => !r.draft && !r.prerelease);
-      if (!pub.length) throw new Error('sin releases');
-      const ultimo = pub[0];
-      const apk = (ultimo.assets || []).find(a => /\.apk$/i.test(a.name)) || (ultimo.assets || [])[0];
-      let total = 0;
-      pub.forEach(r => (r.assets || []).forEach(a => { if (/\.apk$/i.test(a.name)) total += a.download_count || 0; }));
-      return {
-        version: extraerVersion(ultimo, apk),
-        fecha: fmtFecha(ultimo.published_at || ultimo.created_at),
-        tamano: apk ? fmtTamano(apk.size) : '—',
-        descargas: fmtDescargas(total),
-        novedades: ultimo.body || ''
-      };
-    });
-
-  // version.json (raíz del repo): la versión real de la app y, opcionalmente, las novedades
-  const leerVersionJson = () => fetch(VERSION_JSON, { cache: 'no-store' })
-    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(j => {
-      const out = {};
-      if (typeof j === 'string' || typeof j === 'number') { out.version = String(j); return out; }
-      const pick = (o, ks) => { for (const k of ks) if (o && o[k] != null && o[k] !== '') return o[k]; return null; };
-      const ver = pick(j, ['version', 'versionName', 'version_name', 'versión', 'v']);
-      if (ver != null) out.version = String(ver).replace(/^v/i, '');
-      const nov = pick(j, ['novedades', 'notas', 'notes', 'changelog', 'whatsNew']);
-      if (nov != null) out.novedades = Array.isArray(nov) ? nov.join('\n') : String(nov);
-      return out;
-    });
-
-  Promise.allSettled([leerRelease(), leerVersionJson()]).then(([rr, vj]) => {
-    const nuevo = {};
-    if (rr.status === 'fulfilled') Object.assign(nuevo, rr.value);
-    // La versión de version.json manda sobre la que se deduzca del release
-    if (vj.status === 'fulfilled') {
-      if (vj.value.version) nuevo.version = vj.value.version;
-      if (vj.value.novedades) nuevo.novedades = vj.value.novedades;
-    }
-    if (!Object.keys(nuevo).length) { if (!cache) sinDatos(); return; }
-    const datos = Object.assign({}, cache || {}, nuevo);
-    pintar(datos);
-    try { localStorage.setItem(CK, JSON.stringify(datos)); } catch (e) {}
-  });
-
-  /* ---------- Compatibilidad con el dispositivo ---------- */
-  let dispositivo = null;
-  function marcaDe(m) {
-    const reglas = [
-      [/^(SM-|GT-|SC-|SGH-|Galaxy)/i, 'Samsung'], [/^Pixel/i, 'Google'],
-      [/^(Redmi|POCO|Mi\s|M\d{4}[A-Z0-9]+$|\d{6,8}[A-Z]{1,3}$)/i, 'Xiaomi'],
-      [/^(moto|XT\d{4})/i, 'Motorola'], [/^TECNO/i, 'TECNO'], [/^Infinix/i, 'Infinix'], [/^itel/i, 'itel'],
-      [/^HONOR/i, 'HONOR'], [/^(HUAWEI|[A-Z]{3}-L\d{2}|[A-Z]{3}-LX\d)/i, 'Huawei'],
-      [/^CPH\d/i, 'OPPO'], [/^RMX\d/i, 'realme'], [/^(vivo|V\d{4})/i, 'vivo'],
-      [/^(LM-|LG-)/i, 'LG'], [/^Nokia/i, 'Nokia'], [/^OnePlus/i, 'OnePlus']
-    ];
-    for (const [re, marca] of reglas) if (re.test(m)) return marca;
-    return '';
-  }
-  async function detectarDispositivo() {
-    const ua = navigator.userAgent || '';
-    const esIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-    if (esIOS) return { plataforma: 'ios' };
-    if (!/Android/i.test(ua)) return { plataforma: 'otro' };
-    let ver = null, modelo = '';
-    const mv = ua.match(/Android\s([\d.]+)/i);
-    if (mv) ver = parseFloat(mv[1]);
-    const mm = ua.match(/Android\s[\d.]+;\s*([^;)]+)/i);
-    if (mm) modelo = mm[1].replace(/\sBuild\/.*$/i, '').trim();
-    try {
-      const uad = navigator.userAgentData;
-      if (uad && uad.getHighEntropyValues) {
-        const h = await uad.getHighEntropyValues(['model', 'platformVersion']);
-        if (h.model) modelo = h.model;
-        if (h.platformVersion && parseFloat(h.platformVersion) > 0) ver = parseFloat(h.platformVersion);
-      }
-    } catch (e) {}
-    // Chrome reduce el UA y a veces devuelve "K" o "wv" en lugar del modelo real
-    if (!modelo || modelo.length < 2 || /^(K|wv)$/i.test(modelo)) modelo = '';
-    return { plataforma: 'android', androidVer: ver, modelo, marca: modelo ? marcaDe(modelo) : '' };
-  }
-  function renderCompat() {
-    const sec = $('compatSec'), dv = dispositivo;
-    // Si no se puede analizar el dispositivo, la sección no se muestra
-    if (!dv || dv.plataforma === 'otro' || (dv.plataforma === 'android' && dv.androidVer == null)) { sec.hidden = true; return; }
-    const d = datosActuales || {};
-    const ok = dv.plataforma === 'android' && dv.androidVer >= MIN_ANDROID;
-    const st = $('compatStatus');
-    st.className = 'compat-status ' + (ok ? 'ok' : 'bad');
-    st.innerHTML = '';
-    const ic = document.createElement('i');
-    ic.className = 'fa-solid ' + (ok ? 'fa-circle-check' : 'fa-circle-xmark');
-    const tx = document.createElement('div');
-    const t1 = document.createElement('strong'), t2 = document.createElement('small');
-    if (ok) {
-      t1.textContent = 'Funciona en tu dispositivo';
-      t2.textContent = 'Tu versión de Android es compatible con Graduale Nostrum.';
-    } else if (dv.plataforma === 'ios') {
-      t1.textContent = 'No disponible para este dispositivo';
-      t2.textContent = 'Graduale Nostrum es una app para Android.';
-    } else {
-      t1.textContent = 'No compatible con tu dispositivo';
-      t2.textContent = 'Necesitas Android ' + MIN_ANDROID_TXT + ' o superior.';
-    }
-    tx.append(t1, t2); st.append(ic, tx);
-
-    const filas = [];
-    if (dv.plataforma === 'ios') filas.push(['Sistema', 'iOS']);
-    if (dv.marca) filas.push(['Marca', dv.marca]);
-    if (dv.modelo) filas.push(['Modelo', dv.modelo]);
-    if (dv.plataforma === 'android') filas.push(['Tu versión de Android', 'Android ' + dv.androidVer]);
-    filas.push(['Requiere', 'Android ' + MIN_ANDROID_TXT + ' o superior']);
-    filas.push(['Versión de la app', d.version || '—']);
-    filas.push(['Tamaño de descarga', d.tamano || '—']);
-    const cont = $('compatRows');
-    cont.innerHTML = '';
-    filas.forEach(([k, v]) => {
-      const r = document.createElement('div'); r.className = 'row';
-      const a = document.createElement('span'); a.className = 'k'; a.textContent = k;
-      const b = document.createElement('span'); b.className = 'val'; b.textContent = v;
-      r.append(a, b); cont.appendChild(r);
-    });
-    sec.hidden = false;
-  }
-  detectarDispositivo().then(d => { dispositivo = d; renderCompat(); });
-
-  /* ---------- Intento forzado de abrir la app (canto compartido) ---------- */
-  // Necesario porque WhatsApp, Instagram, etc. abren los links en su navegador integrado,
-  // lo que evita que Android detecte que la app puede manejar el enlace.
-  const id = params.get('id');
-  if (id) {
-    const fallbackUrl = window.location.href;
-    const intentUrl = `intent://waljrg.github.io/graduale-links/canto/${window.location.search}#Intent;scheme=https;package=com.waljrg.graduale;S.browser_fallback_url=${encodeURIComponent(fallbackUrl)};end`;
-    window.location.href = intentUrl;
-  }
-</script>
-</body>
-</html>
+</section>
+</main><script>
+var $=function(i){return document.getElementById(i)};
+function pon(k,v){document.querySelectorAll('[data-d="'+k+'"]').forEach(function(e){e.textContent=v})}
+function ver(){var h=location.hash.slice(1),s=$(h);if(!s||s.tagName!="SECTION")h="inicio";document.querySelectorAll("section").forEach(function(e){e.classList.toggle("ver",e.id==h)});scrollTo(0,0)}
+addEventListener("hashchange",ver);ver();
+function fecha(f){return new Date(f).toLocaleDateString("es-NI",{day:"numeric",month:"long",year:"numeric"})}
+fetch("version-android.json?t="+Date.now()).then(function(r){return r.json()}).then(function(d){pon("version",d.version);(d.novedades||[]).forEach(function(n){var l=document.createElement("li");l.textContent=n;$("novedades").appendChild(l)})}).catch(function(){});
+// Descargas, tamaño y fechas salen de GitHub Releases
+fetch("https://api.github.com/repos/gradualenostrum/graduale-links/releases?per_page=100").then(function(r){return r.json()}).then(function(rs){
+var total=0,con=[];rs.forEach(function(r){if(r.draft||r.prerelease)return;var a=r.assets.filter(function(x){return /\.apk$/i.test(x.name)});if(!a.length)return;a.forEach(function(x){total+=x.download_count});con.push({f:r.published_at,a:a[0]})});
+if(!con.length)return;con.sort(function(x,y){return y.f.localeCompare(x.f)});var u=con[0];
+pon("descargas",total);pon("peso",(u.a.size/1048576).toFixed(1)+" MB");pon("fecha",fecha(u.f));pon("lanzamiento",fecha(con[con.length-1].f));
+$("instalar").href=$("actualizar").href=u.a.browser_download_url}).catch(function(){});
+// Solo Chrome en Android puede saber si la app está instalada
+if(navigator.getInstalledRelatedApps)navigator.getInstalledRelatedApps().then(function(a){if(a.length){$("instalar").hidden=true;$("actualizar").hidden=$("abrir").hidden=false}}).catch(function(){});
+if(navigator.userAgentData&&/Android/.test(navigator.userAgent))navigator.userAgentData.getHighEntropyValues(["model","platformVersion"]).then(function(d){
+var m=d.model||"",marca=/^SM-/.test(m)?"Samsung ":/^moto/i.test(m)?"Motorola ":/^(Redmi|Mi |POCO|2\d{3})/.test(m)?"Xiaomi ":/^Pixel/.test(m)?"Google ":"";
+$("equipo").textContent=(marca+m)||"No disponible";var v=parseInt(d.platformVersion);if(v)$("compat").textContent=(v>=8?"Compatible":"No compatible")+" (Android "+v+")"});
+</script></body></html>
