@@ -1,0 +1,459 @@
+{
+  "meta": {
+    "id": "formacion-liturgica-coro-extendida",
+    "titulo": "Cantores del Misterio",
+    "subtitulo": "Tratado de Formación Litúrgica para el Coro Parroquial — Edición Extendida",
+    "coro": "Coro Parroquial San Francisco de Asís — Camoapa, Nicaragua",
+    "descripcion": "Versión extendida y detallada del manual de formación litúrgica, con desarrollo completo de las fuentes patrísticas, conciliares y magisteriales sobre la música sagrada, la estructura de la Misa y la disciplina litúrgica del coro.",
+    "version": "2.0-extendida",
+    "fecha_creacion": "2026-09-03",
+    "paleta": {
+      "morado_principal": "#6A1B9A",
+      "morado_oscuro": "#12091A",
+      "dorado": "#D4AF37",
+      "dorado_claro": "#FFD700",
+      "dorado_oscuro": "#B8860B",
+      "marfil": "#FDFBF7",
+      "carbon": "#2C211F",
+      "rojo_liturgico": "#B71C1C",
+      "verde_liturgico": "#1B5E20",
+      "verde_claro": "#2E7D32"
+    },
+    "tipografia_sugerida": {
+      "titulos": "Cormorant Garamond",
+      "cuerpo": "Cormorant Garamond, serif"
+    },
+    "colores_liturgicos_referencia": {
+      "morado": "Adviento y Cuaresma — penitencia y espera",
+      "blanco_dorado": "Navidad, Pascua, fiestas del Señor, la Virgen y santos no mártires",
+      "rojo": "Pasión, Pentecostés, Apóstoles y mártires",
+      "verde": "Tiempo Ordinario — esperanza y crecimiento",
+      "rosa": "III Domingo de Adviento (Gaudete) y IV de Cuaresma (Laetare) — alegría anticipada"
+    },
+    "leyenda_bloques": {
+      "parrafo": "Explicación general",
+      "cita": "Cita breve y atribuida a un documento o autor",
+      "lista": "Enumeración de puntos",
+      "nota": "Aclaración práctica o pastoral",
+      "prohibicion": "Lo que la norma litúrgica no permite",
+      "permitido": "Lo que la norma litúrgica permite o recomienda"
+    }
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "numero": 1,
+      "titulo": "Por qué necesitamos formación litúrgica",
+      "color_liturgico": "dorado",
+      "resumen": "El fundamento: cantar en la liturgia es un servicio sagrado, no una actuación.",
+      "bloques": [
+        {"tipo": "parrafo", "texto": "San Agustín enseñó que quien canta bien ora dos veces, porque el canto añade al texto de la oración la fuerza del corazón que se dilata en alabanza. Esa es la razón última de la existencia del coro: no adornar la Misa desde fuera, sino orar cantando desde dentro del Rito."},
+        {"tipo": "parrafo", "texto": "El coro no es un grupo musical que 'ameniza' una ceremonia religiosa. Es un ministerio litúrgico, con reglas, disciplina y espiritualidad propias, sometido —como todo lo demás en la Misa— a las normas que la Iglesia ha ido dando a lo largo de veinte siglos para proteger la sacralidad del culto."},
+        {"tipo": "parrafo", "texto": "Esta edición extendida desarrolla con más detalle cada fuente magisterial, cada norma práctica y cada matiz doctrinal que un cantor, organista o director de coro debería conocer para ejercer su servicio con conciencia plena de lo que está haciendo: no cantar 'bonito', sino cantar 'correctamente' al servicio del Misterio que se celebra."},
+        {"tipo": "nota", "texto": "Se recomienda que el director del coro lea este manual completo al menos una vez, y que cada capítulo se trabaje después en pequeñas sesiones formativas de 15-20 minutos antes o después del ensayo semanal."}
+      ]
+    },
+    {
+      "id": "cap-02",
+      "numero": 2,
+      "titulo": "Los Padres de la Iglesia y los orígenes del canto litúrgico",
+      "color_liturgico": "morado",
+      "resumen": "Las raíces patrísticas de la reflexión cristiana sobre la música sagrada.",
+      "bloques": [
+        {"tipo": "parrafo", "texto": "Mucho antes de que existieran instrucciones romanas, los Padres de la Iglesia ya reflexionaron sobre el sentido, el peligro y la belleza del canto en el culto cristiano. Conocer estas raíces ayuda al coro a entender que las normas actuales no son burocracia moderna, sino la maduración de una intuición espiritual muy antigua."},
+        {"tipo": "lista", "titulo": "Voces patrísticas principales", "items": [
+          "San Agustín de Hipona (Confesiones, libro X): confiesa que a veces se deja llevar más por la dulzura del canto que por el contenido de lo cantado, y que esto le hace pecar 'gravemente sin saberlo'; por eso pide que el canto sirva siempre al sentido de las palabras, nunca al revés.",
+          "San Juan Crisóstomo (s. IV): enseña que el canto de los salmos une los corazones de los fieles y los aparta de los cantos mundanos, comparando la asamblea que canta unida con un coro celestial.",
+          "San Basilio Magno (s. IV): en su homilía sobre el Salmo 1, describe el canto de los salmos como una medicina del alma, capaz de instruir la mente mientras deleita el oído, uniendo doctrina y belleza.",
+          "San Isidoro de Sevilla (s. VI-VII), en sus Etimologías, es uno de los primeros en sistematizar el vocabulario de la música eclesiástica y distinguir la música vocal de la instrumental dentro del culto.",
+          "Concilio de Laodicea (s. IV, canon 15): ya restringe el canto litúrgico a los cantores designados ('canónicos'), mostrando que desde muy temprano la Iglesia entendió el canto como un ministerio ordenado, no como participación espontánea desordenada."
+        ]},
+        {"tipo": "cita", "texto": "Pequé, sin darme cuenta, cuando el canto me conmovía más que la verdad que se canta.", "fuente": "San Agustín de Hipona, Confesiones, X, 33"},
+        {"tipo": "nota", "texto": "Esta tensión agustiniana —gozar de la belleza sin perder de vista el contenido— sigue siendo hoy la clave espiritual de todo cantor litúrgico."}
+      ]
+    },
+    {
+      "id": "cap-03",
+      "numero": 3,
+      "titulo": "El Concilio de Trento y la reforma de la música sagrada",
+      "color_liturgico": "rojo",
+      "resumen": "La primera gran depuración disciplinar del canto litúrgico frente a los abusos renacentistas.",
+      "bloques": [
+        {"tipo": "parrafo", "texto": "En el siglo XVI, la polifonía renacentista había llegado a tal complejidad que en muchas catedrales las palabras del texto sagrado se volvían ininteligibles, perdidas entre voces entrelazadas, e incluso se introducían melodías de canciones profanas como base de misas polifónicas. El Concilio de Trento (sesión XXII, 1562) reaccionó ante estos abusos."},
+        {"tipo": "lista", "titulo": "Principios tridentinos sobre la música sagrada", "items": [
+          "Apartar de las iglesias toda música 'donde se mezcle algo lascivo o impuro' con el órgano u otro instrumento.",
+          "Cuidar que el canto ayude —y no estorbe— a que los fieles puedan entender el sentido de las palabras.",
+          "Encomendar a los Obispos vigilar que en sus diócesis no se canten ni se toquen cosas profanas dentro del templo."
+        ]},
+        {"tipo": "nota", "texto": "La tradición atribuye a Giovanni Pierluigi da Palestrina el mérito de demostrar, con su Misa del Papa Marcelo, que era posible componer polifonía a la vez artística y perfectamente inteligible, salvando así a la polifonía sacra de una prohibición más severa que algunos padres conciliares habían propuesto."},
+        {"tipo": "parrafo", "texto": "Este episodio histórico deja una enseñanza permanente para cualquier coro: la belleza musical nunca justifica sacrificar la claridad del texto sagrado ni introducir elementos ajenos al espíritu de oración."}
+      ]
+    },
+    {
+      "id": "cap-04",
+      "numero": 4,
+      "titulo": "Los grandes documentos pontificios modernos",
+      "color_liturgico": "dorado",
+      "resumen": "De San Pío X a Pío XII: el código clásico de la música sagrada previo al Concilio Vaticano II.",
+      "bloques": [
+        {"tipo": "parrafo", "texto": "A comienzos del siglo XX, ante el ingreso de estilos operísticos y sentimentales en las iglesias, San Pío X publicó el documento que se considera fundacional de la disciplina moderna de la música sagrada."},
+        {"tipo": "lista", "titulo": "San Pío X, Motu proprio Tra le sollecitudini (1903) — tres cualidades exigidas a la música sagrada", "items": [
+          "Santidad: debe excluir todo lo profano, tanto en sí misma como en la manera de ejecutarla.",
+          "Verdadero arte: no puede ser música mediocre o vulgar; debe alcanzar calidad artística real.",
+          "Universalidad: aunque cada nación aporte formas propias, deben subordinarse al carácter general de la música sagrada, de modo que ningún oyente de otra nación reciba una impresión desfavorable al escucharla."
+        ]},
+        {"tipo": "parrafo", "texto": "El mismo documento establece que el canto gregoriano es el modelo supremo de la música sagrada de la Iglesia romana, y que la polifonía clásica —especialmente la escuela romana del siglo XVI— es admitida como digna compañera del gregoriano, mientras que la música de estilo teatral queda excluida por su propia naturaleza."},
+        {"tipo": "lista", "titulo": "Otros hitos pontificios del siglo XX", "items": [
+          "Pío XI, Constitución Apostólica Divini cultus (1928): renueva el llamado de Pío X, insiste en la formación musical seria del clero y de los seminaristas, y pide recuperar la 'schola cantorum' en las parroquias.",
+          "Pío XII, Encíclica Mediator Dei (1947): amplía la comprensión de la 'participación activa' de los fieles, no reducida al canto exterior sino entendida como unión interior de mente y corazón con la acción del sacerdote.",
+          "Pío XII, Encíclica Musicae sacrae disciplina (1955): reafirma los principios de Pío X, admite con más apertura el uso de instrumentos modernos si sirven a la dignidad del culto, y prepara el camino a las reformas del Vaticano II."
+        ]}
+      ]
+    },
+    {
+      "id": "cap-05",
+      "numero": 5,
+      "titulo": "El Concilio Vaticano II: Sacrosanctum Concilium, capítulo VI",
+      "color_liturgico": "verde",
+      "resumen": "La carta magna actual de la música sagrada, promulgada en 1963.",
+      "bloques": [
+        {"tipo": "parrafo", "texto": "La Constitución sobre la Sagrada Liturgia dedica su capítulo VI íntegramente a la música sagrada (artículos 112-121). Es el documento base de todo lo que vino después, incluida la Instrucción Musicam sacram."},
+        {"tipo": "cita", "texto": "La tradición musical de la Iglesia universal constituye un tesoro de valor inestimable, que sobresale entre las demás expresiones artísticas.", "fuente": "Sacrosanctum Concilium, 112"},
+        {"tipo": "lista", "titulo": "Principios clave del capítulo VI", "items": [
+          "Art. 112: la música sagrada es 'parte integrante de la liturgia solemne', ligada al texto litúrgico y ordenada a la gloria de Dios y a la santificación de los fieles.",
+          "Art. 114: se manda conservar y fomentar con empeño el tesoro de la música sacra, y en particular las 'scholae cantorum', sobre todo en catedrales y comunidades mayores.",
+          "Art. 116: la Iglesia reconoce el canto gregoriano como propio de la liturgia romana y le da 'el primer lugar' en igualdad de circunstancias, sin excluir otros géneros de música sacra, especialmente la polifonía.",
+          "Art. 118: se recomienda fomentar el canto religioso popular, para que resuene la voz de los fieles en los ejercicios piadosos y en la liturgia misma.",
+          "Art. 121: se pide a los compositores que estudien la tradición del canto sagrado y compongan música nueva de verdadera calidad artística, apta para ser cantada por coros grandes o pequeños, y que favorezca la participación activa de toda la asamblea."
+        ]},
+        {"tipo": "nota", "texto": "Sacrosanctum Concilium no descarta el pasado (gregoriano, polifonía) para 'modernizar' la liturgia; al contrario, pide conservarlo mientras abre la puerta a composiciones nuevas que mantengan el mismo espíritu sagrado."}
+      ]
+    },
+    {
+      "id": "cap-06",
+      "numero": 6,
+      "titulo": "Musicam Sacram (1967): la instrucción de aplicación",
+      "color_liturgico": "morado",
+      "resumen": "El documento técnico que todo director de coro debería conocer casi de memoria.",
+      "bloques": [
+        {"tipo": "parrafo", "texto": "Publicada por la Sagrada Congregación de Ritos el 5 de marzo de 1967, con vigencia desde el Domingo de Pentecostés de ese mismo año, Musicam sacram traduce en normas concretas los principios de Sacrosanctum Concilium. Es, junto con la IGMR, el documento más operativo para el trabajo diario de un coro parroquial."},
+        {"tipo": "parrafo", "texto": "Define la música sagrada como aquella creada para el culto divino y dotada de santidad y de perfección de formas; y recuerda que la acción litúrgica adquiere una forma más noble cuando se celebra con canto, con ministros propios y con participación activa del pueblo."},
+        {"tipo": "lista", "titulo": "Los tres grados de participación cantada en la Misa (MS 28-31)", "items": [
+          "Primer grado: los diálogos y aclamaciones más sencillos entre el sacerdote (o ministros) y el pueblo — saludo inicial, oraciones colecta con su respuesta, aclamaciones del Evangelio, Santo, aclamación después de la Consagración, doxología final del Padre Nuestro, bendición final.",
+          "Segundo grado: partes más extensas del Ordinario y del Propio — Kyrie, Gloria, Credo, oración universal, Padre Nuestro completo.",
+          "Tercer grado: el resto de las partes cantadas — canto de entrada, salmo responsorial, Aleluya, canto de ofertorio, canto de comunión y otros himnos."
+        ]},
+        {"tipo": "nota", "texto": "Regla de oro de Musicam Sacram: el segundo y el tercer grado NUNCA se usan solos; solo pueden emplearse junto con el primer grado. Es decir, un coro que canta hermosos himnos (tercer grado) pero deja mudo al sacerdote y a la asamblea en los diálogos básicos (primer grado) ha invertido el orden correcto de importancia que pide la Iglesia."},
+        {"tipo": "parrafo", "texto": "Sobre el Propio, Musicam sacram (n. 33) señala que conviene que la asamblea participe en la medida de lo posible, sobre todo con respuestas fáciles; y que el salmo responsorial, por pertenecer a la Liturgia de la Palabra, debe ejecutarse con todos sentados y escuchando, participando si es posible en el estribillo."},
+        {"tipo": "parrafo", "texto": "Sobre el Ordinario, Musicam sacram (n. 34) permite que, si se canta a varias voces, lo interprete el coro solo —a capella o con instrumentos— siempre que no se excluya totalmente al pueblo; mientras que en las demás ocasiones el Ordinario puede repartirse entre coro y pueblo, alternando por versículos."},
+        {"tipo": "prohibicion", "texto": "Musicam sacram advierte expresamente que no se puede aprobar la costumbre de confiar todo el Propio y todo el Ordinario únicamente al coro, excluyendo por completo al pueblo de la participación cantada."}
+      ]
+    },
+    {
+      "id": "cap-07",
+      "numero": 7,
+      "titulo": "Los instrumentos musicales en la liturgia",
+      "color_liturgico": "dorado",
+      "resumen": "Qué instrumentos, cuándo y con qué límites.",
+      "bloques": [
+        {"tipo": "parrafo", "texto": "Musicam sacram (nn. 62-66) trata específicamente el uso de instrumentos, un tema muy sensible para los coros parroquiales que suelen incorporar guitarra, teclado, batería u otros instrumentos populares."},
+        {"tipo": "lista", "titulo": "Criterios para el uso de instrumentos", "items": [
+          "El sonido de los instrumentos jamás debe cubrir las voces ni dificultar la comprensión del texto que se canta.",
+          "Todo instrumento debe callar cuando el sacerdote o un ministro pronuncia en voz alta un texto que le corresponde por su función propia (oraciones, lecturas, palabras de la Consagración).",
+          "El órgano ocupa un lugar de honor tradicional para acompañar el canto del coro y del pueblo, tanto en Misas cantadas como rezadas.",
+          "Otros instrumentos pueden admitirse según el juicio y consentimiento de la autoridad eclesiástica competente (Conferencia Episcopal u Obispo diocesano), siempre que se adapten o puedan adaptarse al uso sagrado, correspondan a la dignidad del templo y favorezcan genuinamente la edificación de los fieles."
+        ]},
+        {"tipo": "prohibicion", "texto": "Quedan excluidos los instrumentos que por su propia naturaleza están destinados exclusivamente a la música profana, especialmente aquellos ligados a géneros musicales ruidosos, festivos o de espectáculo, cuyo uso no se adecue al carácter sagrado del templo."},
+        {"tipo": "nota", "texto": "En la práctica pastoral latinoamericana, guitarras, teclados, cuerdas y percusión suave son ampliamente aceptados por las Conferencias Episcopales locales; el criterio decisivo no es tanto 'qué instrumento' sino 'cómo se toca': con sobriedad, al servicio del texto, sin protagonismo ni volumen que opaque a la asamblea."}
+      ]
+    },
+    {
+      "id": "cap-08",
+      "numero": 8,
+      "titulo": "El Propio y el Ordinario de la Misa",
+      "color_liturgico": "verde",
+      "resumen": "Dos categorías de textos que todo cantor debe distinguir con claridad.",
+      "bloques": [
+        {"tipo": "parrafo", "texto": "Toda la parte cantada de la Misa se divide en dos grandes bloques, y confundirlos es uno de los errores más comunes en los coros parroquiales."},
+        {"tipo": "lista", "titulo": "El Ordinario (textos fijos, iguales cada día)", "items": [
+          "Kyrie eleison (Señor, ten piedad)",
+          "Gloria",
+          "Credo (Profesión de fe)",
+          "Sanctus (Santo)",
+          "Agnus Dei (Cordero de Dios)"
+        ]},
+        {"tipo": "lista", "titulo": "El Propio (textos que cambian según el día litúrgico)", "items": [
+          "Antífona de entrada",
+          "Salmo responsorial",
+          "Aclamación antes del Evangelio (Aleluya o versículo)",
+          "Antífona de ofertorio (cuando se usa)",
+          "Antífona de comunión"
+        ]},
+        {"tipo": "nota", "texto": "El Ordinario expresa lo que la Iglesia cree siempre igual; el Propio expresa el misterio concreto que se celebra ese día, esa fiesta o ese tiempo litúrgico. Un coro bien formado programa primero el Propio del día antes de elegir cantos 'libres'."},
+        {"tipo": "parrafo", "texto": "Una precisión importante: aunque el Ordinario tiene el mismo texto todos los días, su música sí puede (y suele) variar según el tiempo litúrgico. Es sano tener un Kyrie, Gloria y Santo 'de Adviento', otro 'de Cuaresma' (sin Gloria) y otro 'de Pascua', para que también musicalmente se perciba el paso del año litúrgico."}
+      ]
+    },
+    {
+      "id": "cap-09",
+      "numero": 9,
+      "titulo": "Qué cantos del Propio están permitidos",
+      "color_liturgico": "dorado",
+      "resumen": "El sistema de cuatro opciones que da la IGMR para entrada, ofertorio y comunión.",
+      "bloques": [
+        {"tipo": "parrafo", "texto": "La Instrucción General del Misal Romano (números 48, 74 y 87) no deja el canto de entrada, de ofertorio o de comunión a la libre improvisación. Establece un orden de opciones que hay que respetar en ese orden de preferencia:"},
+        {"tipo": "lista", "titulo": "Orden de opciones (entrada / ofertorio / comunión)", "items": [
+          "1) La antífona propia del Misal Romano o del Graduale Romano, con su salmo.",
+          "2) La antífona y el salmo del Graduale simplex correspondiente al tiempo litúrgico.",
+          "3) Otro canto adaptado al carácter de esa parte de la Misa, del día o del tiempo, tomado de un cancionero aprobado por la Conferencia Episcopal o por el Obispo diocesano.",
+          "4) Otro canto litúrgico adecuado, aprobado igualmente por la Conferencia Episcopal o el Ordinario del lugar."
+        ]},
+        {"tipo": "lista", "titulo": "Criterios de fondo para evaluar un canto (más allá de si 'suena bonito')", "items": [
+          "Fidelidad doctrinal: el texto no puede contener ambigüedades o errores sobre la fe (cristología, mariología, sacramentos).",
+          "Base bíblica o litúrgica: preferir textos tomados de la Escritura, los salmos o las oraciones oficiales de la Iglesia, o inspirados directamente en ellos.",
+          "Dignidad del lenguaje: evitar vocabulario sentimentaloide, romántico de tipo 'canción de pareja' aplicado a Dios, o excesivamente coloquial para el contexto sagrado.",
+          "Calidad musical: melodía y armonía coherentes con el carácter de oración, no calcadas de géneros puramente comerciales o de moda pasajera.",
+          "Aprobación eclesial: el canto (o al menos el cancionero del que proviene) debe estar reconocido, explícita o tácitamente, por la autoridad diocesana o parroquial."
+        ]},
+        {"tipo": "permitido", "texto": "Está permitido: cantos aprobados por la autoridad eclesiástica competente, cuyo texto sea bíblico, litúrgico o inspirado directamente en la Sagrada Escritura o en los textos litúrgicos, y cuya música sea digna, sacra y bella."},
+        {"tipo": "prohibicion", "texto": "No está permitido: sustituir el Propio del día por cantos de tema genérico sin relación con la fiesta o el tiempo litúrgico solo por gusto musical del coro; usar canciones de autoría dudosa, doctrinalmente imprecisas, o de estilo netamente profano, romántico o comercial adaptado 'a lo religioso'; cambiar los textos oficiales por composiciones propias sin aprobación."},
+        {"tipo": "nota", "texto": "Regla práctica para el coro: antes de programar, preguntar siempre 'qué antífona o salmo propone el Misal para hoy' y partir de ahí, no al revés."}
+      ]
+    },
+    {
+      "id": "cap-10",
+      "numero": 10,
+      "titulo": "El Ordinario en detalle: lo exigido y lo prohibido",
+      "color_liturgico": "morado",
+      "resumen": "Norma más estricta porque el Ordinario expresa la fe común de la Iglesia entera.",
+      "bloques": [
+        {"tipo": "parrafo", "texto": "A diferencia del Propio, el texto del Ordinario no admite creatividad: son fórmulas fijas de la fe de la Iglesia universal y su música solo puede vestir esas palabras, nunca sustituirlas ni parafrasearlas."},
+        {"tipo": "permitido", "texto": "Está permitido: musicalizar el Kyrie, Gloria, Credo, Sanctus y Agnus Dei con melodías gregorianas, polifónicas o contemporáneas, siempre que el texto litúrgico oficial se mantenga íntegro y en el idioma aprobado."},
+        {"tipo": "prohibicion", "texto": "No está permitido: cambiar, resumir, añadir o reemplazar palabras del Gloria, del Credo o del Santo por versiones 'poéticas' o 'modernizadas' compuestas por el coro; omitir el Credo en solemnidades y domingos sin causa litúrgica válida; cantar un 'Santo' o un 'Cordero de Dios' cuya letra no corresponda literalmente al texto del Misal."},
+        {"tipo": "nota", "texto": "El Gloria se omite en Adviento y en Cuaresma según las rúbricas propias de cada tiempo (se canta, en cambio, en las solemnidades y fiestas que caigan en esos tiempos, como la Inmaculada o San José). Esto no es decisión del coro sino del calendario litúrgico, y debe verificarse siempre con el sacerdote o el ordo diocesano."},
+        {"tipo": "parrafo", "texto": "El Padre Nuestro, aunque no pertenece estrictamente al Ordinario musical clásico, se canta o se recita íntegro por todo el pueblo. Aquí surge una de las dudas más frecuentes en los coros: ¿se dice 'Amén' al terminar 'líbranos del mal'? No. Inmediatamente después, sin pausa ni Amén, el sacerdote continúa solo con el embolismo ('Líbranos, Señor, de todos los males...'), y es recién al final de la doxología que sigue ('Porque tuyo es el reino, el poder y la gloria por siempre, Señor') cuando toda la asamblea responde 'Amén'. El coro debe conocer y respetar esta estructura para no cortar el Padre Nuestro con un Amén prematuro ni dejar 'colgado' el final."},
+        {"tipo": "nota", "texto": "Detalle práctico para directores de coro: si el Padre Nuestro se canta, la melodía usada debe dejar un espacio claro (hablado, no cantado por el pueblo) para el embolismo del sacerdote, y retomar el canto —normalmente todos juntos— solo en la doxología final 'Porque tuyo es el reino...'."}
+      ]
+    },
+    {
+      "id": "cap-11",
+      "numero": 11,
+      "titulo": "Los momentos de la Santa Misa",
+      "color_liturgico": "verde",
+      "resumen": "Mapa completo del Rito y el lugar de cada canto dentro de él.",
+      "bloques": [
+        {"tipo": "lista", "titulo": "I. Ritos Iniciales", "items": [
+          "Canto de entrada — acompaña la procesión del sacerdote y ministros.",
+          "Saludo inicial y, en algunos casos, acto penitencial (con el Kyrie si no se cantó ya como parte del acto penitencial).",
+          "Gloria (cuando corresponde según el tiempo litúrgico).",
+          "Oración colecta, que cierra los Ritos Iniciales."
+        ]},
+        {"tipo": "lista", "titulo": "II. Liturgia de la Palabra", "items": [
+          "Primera lectura, salmo responsorial (cantado, con la asamblea sentada y respondiendo el estribillo).",
+          "Segunda lectura (en domingos y solemnidades).",
+          "Aclamación antes del Evangelio (Aleluya, o versículo propio en Cuaresma), de pie.",
+          "Evangelio y homilía.",
+          "Credo (domingos y solemnidades) y Oración Universal u oración de los fieles."
+        ]},
+        {"tipo": "lista", "titulo": "III. Liturgia Eucarística", "items": [
+          "Presentación y preparación de los dones (con canto de ofertorio opcional).",
+          "Oración sobre las ofrendas.",
+          "Plegaria Eucarística: Prefacio, Santo, Consagración (con las dos genuflexiones), doxología final y gran Amén.",
+          "Rito de la Comunión: Padre Nuestro, rito de la paz, Cordero de Dios, Comunión (con su canto propio), oración después de la Comunión."
+        ]},
+        {"tipo": "lista", "titulo": "IV. Ritos de Conclusión", "items": [
+          "Avisos parroquiales (si los hay).",
+          "Bendición final y despedida.",
+          "Canto de salida (opcional, no forma parte estricta del Rito)."
+        ]},
+        {"tipo": "nota", "texto": "¿Dónde empieza y dónde termina exactamente la Liturgia Eucarística? Comienza con la presentación y preparación de los dones (cuando se llevan el pan y el vino al altar) y concluye con la oración después de la comunión, inclusive. Todo lo que va desde el Padre Nuestro hasta esa oración final —incluida la Consagración y la Comunión— pertenece a este bloque central, el corazón sacrificial de la Misa."},
+        {"tipo": "parrafo", "texto": "El canto de salida, aunque muy arraigado en la costumbre parroquial, no es parte obligatoria del Rito: la Misa termina litúrgicamente con la despedida del diácono o sacerdote. El coro puede acompañar la salida como gesto pastoral, pero sabiendo que ya el Rito, en sentido estricto, ha concluido."}
+      ]
+    },
+    {
+      "id": "cap-12",
+      "numero": 12,
+      "titulo": "Las posturas del cuerpo durante toda la Misa",
+      "color_liturgico": "rojo",
+      "resumen": "De pie, sentados, de rodillas: el cuerpo también reza, y el coro también debe hacerlo bien.",
+      "bloques": [
+        {"tipo": "parrafo", "texto": "La IGMR (n. 96) recuerda que la unidad de gestos y posturas de toda la asamblea hace visible la unidad del Cuerpo de Cristo que se reúne a celebrar. El coro, por estar visible a todos, tiene una responsabilidad añadida en guardar exactamente estas posturas, incluso cuando no está cantando en ese momento."},
+        {"tipo": "lista", "titulo": "De pie (IGMR 43)", "items": [
+          "Desde el inicio del canto de entrada (o cuando el sacerdote se dirige al altar) hasta la oración colecta, inclusive.",
+          "Durante el canto del Aleluya (o aclamación propia de Cuaresma) y durante la proclamación del Evangelio.",
+          "Mientras se hace la profesión de fe (Credo) y la Oración Universal.",
+          "Desde la invitación 'Oren, hermanos...' antes de la oración sobre las ofrendas, hasta el final de la Misa, con la excepción de la Consagración (de rodillas) y de los momentos en que se indique sentarse."
+        ]},
+        {"tipo": "lista", "titulo": "Sentados (IGMR 43)", "items": [
+          "Durante las lecturas anteriores al Evangelio y el salmo responsorial.",
+          "Durante la homilía.",
+          "Durante la preparación de los dones (ofertorio), antes de ponerse de pie para la oración sobre las ofrendas.",
+          "Según las circunstancias, durante el sagrado silencio después de la Comunión."
+        ]},
+        {"tipo": "lista", "titulo": "De rodillas", "items": [
+          "Durante toda la Consagración, salvo causa razonable de salud, estrechez del lugar o gran número de asistentes (IGMR 43).",
+          "Quien no pueda arrodillarse debe hacer una inclinación profunda mientras el sacerdote hace la genuflexión.",
+          "Donde exista la costumbre —como en gran parte de Hispanoamérica— de permanecer de rodillas desde el final del 'Santo' hasta después del gran Amén, e incluso hasta el 'Cordero de Dios', el mismo n. 43 de la IGMR permite conservar loablemente esa costumbre local."
+        ]},
+        {"tipo": "cita", "texto": "Quien aprende a creer, aprende también a arrodillarse [...] una fe que desconociese el arrodillarse estaría enferma en uno de sus puntos capitales.", "fuente": "Joseph Ratzinger, sobre el sentido del arrodillarse en la liturgia"},
+        {"tipo": "nota", "texto": "El coro no está exento de estas posturas por el hecho de estar cantando o tocando un instrumento: en la medida en que la disposición física del grupo lo permita, debe procurar mantenerse de pie, sentado o de rodillas junto con el resto de la asamblea, y no de pie de forma permanente 'porque toca cantar'."}
+      ]
+    },
+    {
+      "id": "cap-13",
+      "numero": 13,
+      "titulo": "La Consagración: los dos momentos de la genuflexión",
+      "color_liturgico": "rojo",
+      "resumen": "El instante más sagrado de la Misa y la postura correcta del cuerpo.",
+      "bloques": [
+        {"tipo": "parrafo", "texto": "Durante la Plegaria Eucarística, el sacerdote pronuncia las palabras de la Consagración sobre el pan y luego sobre el vino. Tras cada consagración eleva la Hostia y después el Cáliz para mostrarlos al pueblo, y en cada uno de esos dos momentos hace una genuflexión de adoración: una después de consagrar y elevar la Hostia, y otra después de consagrar y elevar el Cáliz (IGMR 179-180)."},
+        {"tipo": "cita", "texto": "Los fieles [...] estarán de rodillas [...] durante la consagración, a no ser que se lo impida la estrechez del lugar, el gran número de los participantes u otra causa razonable.", "fuente": "IGMR, n. 43"},
+        {"tipo": "nota", "texto": "Quien por alguna razón justa no pueda arrodillarse debe hacer una inclinación profunda del cuerpo mientras el sacerdote hace la genuflexión. Es un gesto de adoración, no una simple costumbre: reconoce la Presencia Real de Cristo bajo las especies de pan y vino."},
+        {"tipo": "prohibicion", "texto": "Durante estos dos momentos el coro debe guardar silencio absoluto: no se canta ni se toca ningún instrumento mientras el sacerdote eleva la Hostia y el Cáliz. Si se usa campanilla o incienso, corresponde a los acólitos o al diácono, no al coro."},
+        {"tipo": "parrafo", "texto": "El silencio en este momento no es un simple 'no hacer ruido': es la respuesta más elocuente que puede dar un coro ante el Misterio. La Iglesia, con el Catecismo (n. 1378), enseña que este culto de adoración que rendimos a la Eucaristía —doblando la rodilla o inclinándonos profundamente— es el mismo que se rinde fuera de la Misa ante el Santísimo expuesto o reservado."}
+      ]
+    },
+    {
+      "id": "cap-14",
+      "numero": 14,
+      "titulo": "El silencio y el aplauso en la liturgia",
+      "color_liturgico": "morado",
+      "resumen": "Por qué la Iglesia pide evitar el aplauso dentro del Rito, y la única excepción prudencial.",
+      "bloques": [
+        {"tipo": "cita", "texto": "Todos deben evitar cualquier cosa que pueda introducir confusión o distraer de la naturaleza sagrada de la celebración.", "fuente": "Redemptionis Sacramentum, n. 5"},
+        {"tipo": "cita", "texto": "Donde irrumpe el aplauso en la liturgia por causa de algún logro humano, es señal segura de que se ha perdido completamente la esencia de la liturgia.", "fuente": "Joseph Ratzinger, El espíritu de la liturgia"},
+        {"tipo": "parrafo", "texto": "La razón de fondo es sencilla: la Misa no está centrada en el hombre —ni en el sacerdote, ni en el coro, ni en un predicador especialmente elocuente— sino en Dios. El aplauso, gesto propio de un espectáculo o de un logro humano, desvía la atención del Misterio hacia una persona o un momento 'lucido', y por eso el Magisterio pide evitarlo dentro de la celebración: al terminar una canción, tras una buena homilía, al presentarse una autoridad, o en cualquier otro momento del Rito."},
+        {"tipo": "prohibicion", "texto": "No corresponde aplaudir: al coro después de un canto, al sacerdote después de la homilía, a bautizados, quinceañeras, novios o autoridades civiles presentes, ni a ningún otro protagonismo humano dentro de la Misa."},
+        {"tipo": "permitido", "texto": "Excepción prudencial y pastoral: en muchas comunidades es costumbre aplaudir de forma breve a la Virgen o a un santo —por ejemplo, al entrar o salir una imagen en procesión, o al final de un canto mariano en una fiesta patronal—. Esto no está dirigido a ningún ser humano ni interrumpe el Rito sacramental en sí, por lo que suele tolerarse como expresión de piedad popular, especialmente fuera del núcleo central de la Misa (Liturgia de la Palabra y Liturgia Eucarística). Aun así, la norma general de sobriedad recomienda usarlo con mucha mesura y nunca durante la Consagración, la Comunión o cualquier momento central del Rito."},
+        {"tipo": "nota", "texto": "Criterio práctico para el director de coro: si el aplauso está dirigido 'hacia arriba' (a Dios, a la Virgen, a un santo, en un contexto de piedad popular y fuera del núcleo eucarístico) hay mayor tolerancia; si está dirigido 'hacia los lados' (a personas presentes, a un desempeño humano, al propio coro) debe evitarse siempre dentro de la Misa."}
+      ]
+    },
+    {
+      "id": "cap-15",
+      "numero": 15,
+      "titulo": "La función del coro y su ubicación en el templo",
+      "color_liturgico": "dorado",
+      "resumen": "Un ministerio de servicio, no un escenario — y un lugar físico que lo expresa.",
+      "bloques": [
+        {"tipo": "parrafo", "texto": "Sacrosanctum Concilium (art. 114) pide fomentar con empeño las scholae cantorum, sobre todo en las iglesias mayores. Musicam sacram describe con precisión el papel del coro: sostener el canto del pueblo, ejecutar con arte las partes que le son propias, y ayudar a que los fieles participen activamente, nunca sustituir ni opacar la voz de la asamblea."},
+        {"tipo": "lista", "titulo": "Funciones propias del coro", "items": [
+          "Animar y sostener el canto del pueblo en las partes que corresponden a la asamblea.",
+          "Ejecutar con calidad artística las partes que la tradición reserva a la schola (partes más elaboradas del Propio o del Ordinario).",
+          "Preparar con antelación y ensayo serio el repertorio de cada celebración, en sintonía con el tiempo litúrgico.",
+          "Servir de puente entre el sacerdote y la asamblea, nunca convertirse en el centro de atención."
+        ]},
+        {"tipo": "parrafo", "texto": "Sobre el lugar físico del coro, Musicam sacram (n. 23) y la IGMR (n. 312) coinciden en un mismo principio: el coro debe ubicarse de manera que se manifieste claramente su naturaleza de parte de la asamblea que ejerce una función particular, ni escondido del todo ni instalado como un 'escenario' frente al pueblo que desplace la centralidad del altar y del ambón."},
+        {"tipo": "nota", "texto": "En la práctica, esto significa evitar dos extremos: un coro tan visible y al frente que roba protagonismo al altar, o un coro tan oculto que impide su función de animar el canto de la asamblea. Cada templo, según su arquitectura, deberá encontrar el equilibrio, siempre en diálogo con el párroco."},
+        {"tipo": "nota", "texto": "Un coro que 'canta bonito' pero no ayuda a que el pueblo participe, o que elige música por gusto personal sin atender al tiempo litúrgico, ha perdido de vista su función ministerial."}
+      ]
+    },
+    {
+      "id": "cap-16",
+      "numero": 16,
+      "titulo": "Espiritualidad del cantor litúrgico",
+      "color_liturgico": "morado",
+      "resumen": "Cantar es un acto de fe antes que un acto de técnica.",
+      "bloques": [
+        {"tipo": "parrafo", "texto": "San Agustín advertía también sobre el riesgo opuesto: dejarse llevar por el placer estético del canto olvidando el sentido de las palabras que se cantan. La espiritualidad del cantor litúrgico se mueve entre dos extremos que hay que evitar: cantar sin fe (mero desempeño técnico) y cantar sin excelencia (descuido del don recibido)."},
+        {"tipo": "lista", "titulo": "Actitudes que pide la tradición espiritual del canto litúrgico", "items": [
+          "Orar antes de cantar: llegar con tiempo, en silencio, pidiendo que la voz sirva a la oración del pueblo.",
+          "Humildad: recordar que se canta 'a Dios' y 'para el pueblo', no para lucirse.",
+          "Fidelidad y disciplina: puntualidad en ensayos, estudio del repertorio, cuidado de la voz como un don recibido.",
+          "Vida sacramental: procurar la confesión y la comunión frecuentes; el coro no es un espectáculo, es un servicio que brota de la vida de fe.",
+          "Caridad fraterna dentro del grupo: un coro dividido por rivalidades desedifica tanto como un canto mal ensayado.",
+          "Estudio permanente: conocer el tiempo litúrgico, las lecturas del día y el sentido del canto que se interpreta, para cantar 'con inteligencia' y no solo 'con la voz'."
+        ]},
+        {"tipo": "cita", "texto": "Qui bene cantat, bis orat — Quien canta bien, ora dos veces.", "fuente": "Atribuido a San Agustín de Hipona"},
+        {"tipo": "parrafo", "texto": "Un buen ejercicio formativo es que, antes de cada ensayo, alguien del coro lea brevemente el Evangelio del domingo que se prepara: cantar 'sabiendo por qué' cambia por completo la calidad espiritual de la interpretación, incluso cuando la calidad técnica todavía está en formación."}
+      ]
+    },
+    {
+      "id": "cap-17",
+      "numero": 17,
+      "titulo": "Vestimenta y comportamiento del coro",
+      "color_liturgico": "dorado",
+      "resumen": "Signos externos coherentes con el servicio que se presta.",
+      "bloques": [
+        {"tipo": "parrafo", "texto": "El Magisterio universal no fija un uniforme exacto para los coros parroquiales (a diferencia de los ministros ordenados y sus vestiduras litúrgicas), pero sí establece un principio claro que cada parroquia o diócesis concreta según su cultura: la dignidad, sobriedad y modestia del vestido deben corresponder a la sacralidad del lugar y del servicio que se presta."},
+        {"tipo": "lista", "titulo": "Criterios prácticos para el coro", "items": [
+          "Vestimenta uniforme, sobria y digna, definida por el director o la parroquia (evitar ropa llamativa, deportiva o inapropiada para el templo).",
+          "Puntualidad y presencia ordenada en el espacio destinado al coro, sin ir y venir durante la celebración salvo necesidad real.",
+          "Evitar el uso de teléfonos móviles para fines ajenos a la partitura o letra durante la Misa.",
+          "Guardar la misma reverencia corporal que el resto de la asamblea: de pie, sentados o de rodillas según el momento del Rito, incluso mientras no se está cantando.",
+          "Evitar conversaciones, risas o comentarios entre miembros del coro durante la celebración, incluso en los momentos en que no se está cantando."
+        ]},
+        {"tipo": "nota", "texto": "El coro, por estar visible a toda la asamblea, tiene una responsabilidad añadida: su comportamiento corporal (postura, atención, recogimiento) predica tanto como su voz."},
+        {"tipo": "parrafo", "texto": "Un criterio útil para decidir sobre vestimenta en fiestas especiales (bodas, primeras comuniones, celebraciones patronales): preguntarse si esa prenda o color distraería la atención del Misterio hacia el propio coro. Si la respuesta es sí, mejor optar por la sobriedad habitual."}
+      ]
+    },
+    {
+      "id": "cap-18",
+      "numero": 18,
+      "titulo": "Glosario litúrgico extendido",
+      "color_liturgico": "verde",
+      "resumen": "Términos que todo miembro del coro debería manejar con soltura.",
+      "bloques": [
+        {"tipo": "lista", "titulo": "Términos clave", "items": [
+          "Propio: textos y cantos que cambian según el día o tiempo litúrgico (entrada, salmo, aleluya, ofertorio, comunión).",
+          "Ordinario: textos fijos de la Misa, iguales cada día (Kyrie, Gloria, Credo, Sanctus, Agnus Dei).",
+          "IGMR: Instrucción General del Misal Romano, norma que regula el desarrollo completo de la Misa.",
+          "Embolismo: oración que el sacerdote dice a solas inmediatamente después del Padre Nuestro, antes de la doxología final.",
+          "Doxología: fórmula de alabanza a la Trinidad; en la Plegaria Eucarística es 'Por Cristo, con Él y en Él...'.",
+          "Schola cantorum: coro litúrgico especializado, con función ministerial reconocida por la tradición.",
+          "Genuflexión: doblar la rodilla derecha hasta el suelo en señal de adoración, propia ante el Santísimo Sacramento.",
+          "Antífona: breve texto bíblico o litúrgico que enmarca un salmo o momento de la Misa.",
+          "Graduale Romano / Graduale simplex: libros oficiales de canto gregoriano de la Iglesia romana.",
+          "Epíclesis: invocación al Espíritu Santo sobre las ofrendas, previa a las palabras de la Consagración.",
+          "Prefacio: oración solemne de acción de gracias que introduce el Santo, al inicio de la Plegaria Eucarística.",
+          "Solemnidad: grado más alto de fiesta en el calendario litúrgico (por ejemplo, Navidad, Pascua, Corpus Christi).",
+          "Tiempo litúrgico: cada uno de los períodos del año litúrgico (Adviento, Navidad, Cuaresma, Pascua, Tiempo Ordinario), con color y tono propios.",
+          "Ordo: calendario litúrgico oficial de una diócesis, que indica lecturas, color y grado de cada celebración."
+        ]}
+      ]
+    },
+    {
+      "id": "cap-19",
+      "numero": 19,
+      "titulo": "Preguntas frecuentes del coro",
+      "color_liturgico": "morado",
+      "resumen": "Dudas prácticas resueltas de forma directa, a modo de referencia rápida.",
+      "bloques": [
+        {"tipo": "nota", "texto": "¿Se puede cantar cualquier canción religiosa en la Misa? No. Debe cumplir el sistema de opciones de la IGMR y los criterios de fidelidad doctrinal y dignidad artística explicados en el capítulo 9."},
+        {"tipo": "nota", "texto": "¿El coro debe pararse cuando entra la procesión aunque no esté cantando en ese instante? Sí, salvo imposibilidad física del espacio; la postura de pie corresponde a toda la asamblea, incluido el coro."},
+        {"tipo": "nota", "texto": "¿Se puede tocar un instrumento suavemente durante la homilía como 'fondo musical'? No; durante la homilía todo instrumento debe callar, pues es un momento de escucha de la Palabra proclamada por el sacerdote."},
+        {"tipo": "nota", "texto": "¿Qué se hace si el pueblo, por costumbre local, aplaude tras el canto de entrada? Es una situación a corregir con catequesis paciente, explicando que ese gesto —aunque bien intencionado— no corresponde dentro del Rito; corresponde al director de coro y al párroco trabajar juntos esta formación."},
+        {"tipo": "nota", "texto": "¿El coro puede elegir libremente el canto de salida? Sí, con mayor libertad que en las demás partes, ya que el canto de salida no es parte obligatoria del Rito; aun así debe mantener coherencia con el tiempo litúrgico y la dignidad del culto."}
+      ]
+    },
+    {
+      "id": "cap-20",
+      "numero": 20,
+      "titulo": "Fuentes citadas",
+      "color_liturgico": "morado",
+      "resumen": "Bibliografía magisterial y patrística de referencia de este manual.",
+      "bloques": [
+        {"tipo": "lista", "titulo": "Fuentes patrísticas y conciliares antiguas", "items": [
+          "San Agustín de Hipona, Confesiones, libro X.",
+          "San Juan Crisóstomo, homilías sobre los Salmos.",
+          "San Basilio Magno, Homilía sobre el Salmo 1.",
+          "San Isidoro de Sevilla, Etimologías, libro III (De Musica).",
+          "Concilio de Laodicea (s. IV), canon 15.",
+          "Concilio de Trento, sesión XXII (1562), decreto sobre lo que se ha de observar y evitar en la celebración de la Misa."
+        ]},
+        {"tipo": "lista", "titulo": "Documentos pontificios y del Magisterio moderno", "items": [
+          "San Pío X, Motu proprio Tra le sollecitudini (1903).",
+          "Pío XI, Constitución Apostólica Divini cultus (1928).",
+          "Pío XII, Encíclica Mediator Dei (1947).",
+          "Pío XII, Encíclica Musicae sacrae disciplina (1955).",
+          "Concilio Vaticano II, Constitución Sacrosanctum Concilium sobre la Sagrada Liturgia (1963), cap. VI.",
+          "Sagrada Congregación de Ritos, Instrucción Musicam sacram sobre la música en la sagrada liturgia (1967).",
+          "Congregación para el Culto Divino y la Disciplina de los Sacramentos, Instrucción General del Misal Romano (IGMR), edición típica vigente.",
+          "Congregación para el Culto Divino y la Disciplina de los Sacramentos, Instrucción Redemptionis Sacramentum (2004).",
+          "Benedicto XVI, Exhortación Apostólica Sacramentum Caritatis (2007).",
+          "Joseph Ratzinger / Benedicto XVI, El espíritu de la liturgia (2000).",
+          "Catecismo de la Iglesia Católica, nn. 1378-1381 sobre el culto eucarístico."
+        ]},
+        {"tipo": "nota", "texto": "Manual elaborado para uso interno de formación del coro. Para consulta detallada de cualquier documento, se recomienda acudir al texto oficial completo en vatican.va o en las ediciones aprobadas por la Conferencia Episcopal correspondiente."}
+      ]
+    }
+  ]
+}
