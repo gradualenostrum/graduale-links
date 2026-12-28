@@ -1,0 +1,273 @@
+{
+ "oraciones": {
+  "padrenuestro": "Padre nuestro, que estás en el cielo, santificado sea tu Nombre; venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo.\nDanos hoy nuestro pan de cada día; perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación, y líbranos del mal. Amén.",
+  "avemaria": "Dios te salve, María, llena eres de gracia, el Señor es contigo. Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús.\nSanta María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén.",
+  "gloria": "Gloria al Padre, y al Hijo, y al Espíritu Santo. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.",
+  "avemaria_fin": "Llena eres de gracia, el Señor es contigo. Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús.\nSanta María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén."
+ },
+ "jaculatorias": [
+  "María, Madre de gracia, Madre de misericordia, defiéndenos de nuestros enemigos y ampáranos, gran Señora, ahora y en la hora de nuestra muerte. Amén.",
+  "Oh Virgen Santísima, no permitáis que vivamos ni muramos en pecado mortal ni venial.",
+  "Oh Jesús mío, perdona nuestros pecados, líbranos del fuego del infierno, lleva al cielo a todas las almas, especialmente a las más necesitadas de tu misericordia.",
+  "Santísima Virgen María, tú eres mi madre, la madre de todos nosotros los pecadores, ruega por nosotros que recurrimos a ti.",
+  "Castísimo San José, aumenta nuestra fe."
+ ],
+ "misterios": {
+  "gozosos": [
+   {
+    "nombre": "La Encarnación del Hijo de Dios",
+    "meditacion": "Dios entra en lo sencillo. María escucha y se hace disponible; dejemos que su palabra encuentre lugar en nosotros.",
+    "fruto": "La humildad",
+    "cita": "Lucas 1:28",
+    "lectura": "El ángel entró en el lugar donde María estaba y le dijo: «Salve, llena de gracia, el Señor es contigo»."
+   },
+   {
+    "nombre": "La Visitación de María a su prima Isabel",
+    "meditacion": "María lleva a Jesús sirviendo. Quien tiene a Cristo sale al encuentro de quien lo necesita.",
+    "fruto": "El amor al prójimo",
+    "cita": "Lucas 1:41-42",
+    "lectura": "Cuando Isabel oyó el saludo de María, el niño saltó en su seno, y ella dijo a voces: «Bendita tú entre las mujeres y bendito el fruto de tu vientre»."
+   },
+   {
+    "nombre": "El Nacimiento del Hijo de Dios",
+    "meditacion": "El Rey nace sin lujos. Hagámosle sitio quitando lo que nos sobra en el corazón.",
+    "fruto": "La pobreza",
+    "cita": "Lucas 2:7",
+    "lectura": "Dio a luz a su hijo primogénito, lo envolvió en pañales y lo reclinó en un pesebre, porque no había sitio para ellos en la posada."
+   },
+   {
+    "nombre": "La Presentación de Jesús en el templo",
+    "meditacion": "María y José cumplen con amor. Ofrezcamos a Dios lo que más queremos.",
+    "fruto": "La obediencia",
+    "cita": "Lucas 2:22-23",
+    "lectura": "Cuando se cumplieron los días de su purificación, según la ley de Moisés, llevaron a Jesús a Jerusalén para presentarlo al Señor."
+   },
+   {
+    "nombre": "El Niño Jesús perdido y hallado en el templo",
+    "meditacion": "Cuando sintamos que hemos perdido a Jesús, busquémoslo en la casa del Padre.",
+    "fruto": "El gozo de hallar a Jesús",
+    "cita": "Lucas 2:46",
+    "lectura": "A los tres días lo encontraron en el templo, sentado en medio de los doctores, oyéndoles y preguntándoles."
+   }
+  ],
+  "luminosos": [
+   {
+    "nombre": "El Bautismo de Jesús en el Jordán",
+    "meditacion": "Por el bautismo somos hijos amados. Vivamos hoy como tales.",
+    "fruto": "La apertura al Espíritu Santo",
+    "cita": "Mateo 3:16-17",
+    "lectura": "Bautizado Jesús, se abrieron los cielos y vio al Espíritu de Dios bajar como paloma. Y una voz decía: «Este es mi Hijo, el amado»."
+   },
+   {
+    "nombre": "Las bodas de Caná",
+    "meditacion": "María ve lo que falta y nos lleva a obedecer a su Hijo.",
+    "fruto": "A Jesús por María",
+    "cita": "Juan 2:5-7",
+    "lectura": "Su madre dijo a los sirvientes: «Hagan lo que él les diga». Jesús dijo: «Llenen de agua esas tinajas». Y las llenaron hasta el borde."
+   },
+   {
+    "nombre": "El anuncio del Reino de Dios",
+    "meditacion": "El Reino se anuncia con palabras y obras. Convertirse es volver confiados a Dios.",
+    "fruto": "El arrepentimiento y la confianza en Dios",
+    "cita": "Mateo 10:7-8",
+    "lectura": "Vayan proclamando que el Reino de los cielos está cerca. Curen enfermos, resuciten muertos, limpien leprosos, expulsen demonios. Gratis lo recibieron, denlo gratis."
+   },
+   {
+    "nombre": "La Transfiguración del Señor",
+    "meditacion": "La oración transforma. Escuchemos a Jesús para reflejar su luz.",
+    "fruto": "La santidad",
+    "cita": "Lucas 9:29.35",
+    "lectura": "Mientras oraba, cambió el aspecto de su rostro y sus vestidos eran de una blancura fulgurante. De la nube salió una voz: «Este es mi Hijo, mi elegido; escúchenlo»."
+   },
+   {
+    "nombre": "La institución de la Eucaristía",
+    "meditacion": "Jesús se queda con nosotros. Adorémoslo y aprendamos a entregarnos.",
+    "fruto": "La adoración",
+    "cita": "Lucas 22:19-20",
+    "lectura": "Tomó pan, dio gracias, lo partió y dijo: «Este es mi cuerpo, entregado por ustedes». Y la copa: «Esta es la nueva alianza en mi sangre»."
+   }
+  ],
+  "dolorosos": [
+   {
+    "nombre": "La oración de Jesús en el huerto",
+    "meditacion": "En la angustia, Jesús ora. Velemos con él y digamos sí al Padre.",
+    "fruto": "El dolor por los pecados",
+    "cita": "Lucas 22:44-45",
+    "lectura": "Entró en agonía y oraba más intensamente; su sudor era como gotas de sangre. Se levantó de la oración y halló a sus discípulos dormidos por la tristeza."
+   },
+   {
+    "nombre": "La flagelación del Señor",
+    "meditacion": "Cristo sufre en su cuerpo. Respetemos el nuestro y el de los demás.",
+    "fruto": "La pureza",
+    "cita": "Juan 19:1",
+    "lectura": "Entonces Pilato tomó a Jesús y mandó azotarlo."
+   },
+   {
+    "nombre": "La coronación de espinas",
+    "meditacion": "Jesús soporta la burla sin odio. Pidamos valor para no avergonzarnos de él.",
+    "fruto": "El valor",
+    "cita": "Mateo 27:28-29",
+    "lectura": "Lo desnudaron, lo vistieron de púrpura, trenzaron una corona de espinas y se la pusieron. Arrodillándose, se burlaban: «¡Salve, rey de los judíos!»."
+   },
+   {
+    "nombre": "Jesús con la cruz a cuestas",
+    "meditacion": "Cada cruz pesa menos cuando se lleva detrás de Jesús.",
+    "fruto": "La paciencia",
+    "cita": "Juan 19:17",
+    "lectura": "Cargando él mismo con su cruz, salió hacia el lugar llamado Calvario, que en hebreo se dice Gólgota."
+   },
+   {
+    "nombre": "La crucifixión y muerte del Señor",
+    "meditacion": "Amó hasta el fin. Pongamos también nuestra vida en manos del Padre.",
+    "fruto": "La perseverancia",
+    "cita": "Lucas 23:46",
+    "lectura": "Jesús, con fuerte voz, dijo: «Padre, en tus manos encomiendo mi espíritu». Y dicho esto, expiró."
+   }
+  ],
+  "gloriosos": [
+   {
+    "nombre": "La Resurrección del Señor",
+    "meditacion": "La tumba vacía sostiene nuestra fe: la muerte no tiene la última palabra.",
+    "fruto": "La fe",
+    "cita": "Marcos 16:6",
+    "lectura": "«No se asusten. Buscan a Jesús Nazareno, el crucificado. No está aquí, ha resucitado. Vean el lugar donde lo pusieron»."
+   },
+   {
+    "nombre": "La Ascensión del Señor",
+    "meditacion": "Donde está la Cabeza espera llegar el cuerpo. Caminemos mirando al cielo.",
+    "fruto": "La esperanza",
+    "cita": "Marcos 16:19",
+    "lectura": "El Señor Jesús, después de hablarles, fue elevado al cielo y se sentó a la derecha de Dios."
+   },
+   {
+    "nombre": "La venida del Espíritu Santo",
+    "meditacion": "El Espíritu enciende el amor y quita el miedo. Pidámoslo para nuestra comunidad.",
+    "fruto": "El amor a Dios",
+    "cita": "Hechos 2:4",
+    "lectura": "Quedaron todos llenos del Espíritu Santo y se pusieron a hablar en otras lenguas, según el Espíritu les concedía expresarse."
+   },
+   {
+    "nombre": "La Asunción de María",
+    "meditacion": "María ya goza lo que esperamos. Que nos acompañe hasta el último día.",
+    "fruto": "La gracia de una buena muerte",
+    "cita": "Apocalipsis 12:1",
+    "lectura": "Una gran señal apareció en el cielo: una mujer vestida de sol, con la luna bajo sus pies y una corona de doce estrellas."
+   },
+   {
+    "nombre": "La coronación de María como Reina",
+    "meditacion": "Tenemos una Madre Reina. Acudamos a ella con confianza de hijos.",
+    "fruto": "La confianza en la intercesión de María",
+    "cita": "Judit 15:9-10",
+    "lectura": "Tú eres la gloria de Jerusalén, el orgullo de Israel, el honor de nuestro pueblo. Que el Señor todopoderoso te bendiga eternamente."
+   }
+  ]
+ },
+ "inicio": [
+  {
+   "titulo": "Saludo",
+   "texto": "V/ Ave María Purísima.\nR/ Sin pecado concebida."
+  },
+  {
+   "titulo": "Señal de la cruz",
+   "texto": "Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro. En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén."
+  },
+  {
+   "titulo": "Acto de contrición",
+   "texto": "Jesús, mi Señor y Redentor: yo me arrepiento de todos los pecados que he cometido hasta hoy, y me pesa de todo corazón, porque con ellos ofendí a un Dios tan bueno. Propongo firmemente no volver a pecar y confío en que, por tu infinita misericordia, me perdonarás todas mis culpas y me llevarás a la vida eterna. Amén."
+  },
+  {
+   "titulo": "Credo",
+   "texto": "Creo en Dios, Padre todopoderoso, Creador del cielo y de la tierra. Creo en Jesucristo, su único Hijo, nuestro Señor, que fue concebido por obra y gracia del Espíritu Santo, nació de santa María Virgen, padeció bajo el poder de Poncio Pilato, fue crucificado, muerto y sepultado, descendió a los infiernos, al tercer día resucitó de entre los muertos, subió a los cielos y está sentado a la derecha de Dios, Padre todopoderoso. Desde allí ha de venir a juzgar a vivos y muertos.\nCreo en el Espíritu Santo, la santa Iglesia católica, la comunión de los santos, el perdón de los pecados, la resurrección de la carne y la vida eterna. Amén."
+  },
+  {
+   "titulo": "Ofrecimiento",
+   "texto": ""
+  }
+ ],
+ "salutaciones": [
+  "Dios te salve, María Santísima, hija de Dios Padre, Virgen purísima y castísima antes del parto. En tus manos, Señora, pongo mi fe para que la ilumines.",
+  "Dios te salve, María Santísima, Madre de Dios Hijo, Virgen purísima y castísima en el parto. En tus manos, Señora, pongo mi esperanza para que la alientes.",
+  "Dios te salve, María Santísima, esposa de Dios Espíritu Santo, Virgen purísima y castísima después del parto. En tus manos, Señora, ponemos nuestra caridad para que la inflames."
+ ],
+ "final": [
+  {
+   "titulo": "Acción de gracias",
+   "texto": "Gracias te damos, oh soberana Princesa, por los favores que todos los días recibimos de tus benéficas manos. Dígnate, Señora, mantenernos ahora y siempre bajo tu protección y amparo. Y para más agradecerte, te saludaremos con una salve."
+  },
+  {
+   "titulo": "La Salve",
+   "texto": "Dios te salve, Reina y Madre de misericordia, vida, dulzura y esperanza nuestra; Dios te salve. A ti llamamos los desterrados hijos de Eva; a ti suspiramos, gimiendo y llorando en este valle de lágrimas. Ea, pues, Señora, abogada nuestra, vuelve a nosotros esos tus ojos misericordiosos; y después de este destierro, muéstranos a Jesús, fruto bendito de tu vientre. ¡Oh clemente, oh piadosa, oh dulce Virgen María!"
+  },
+  {
+   "titulo": "Letanías",
+   "texto": "V/ Señor, ten piedad.\nR/ Señor, ten piedad.\n\nV/ Cristo, ten piedad.\nR/ Cristo, ten piedad.\n\nV/ Señor, ten piedad.\nR/ Señor, ten piedad.\n\nV/ Cristo, óyenos.\nR/ Cristo, óyenos.\n\nV/ Cristo, escúchanos.\nR/ Cristo, escúchanos.\n\nV/ Dios Padre celestial,\nR/ ten misericordia de nosotros.\n\nV/ Dios Hijo, Redentor del mundo,\nR/ ten misericordia de nosotros.\n\nV/ Dios Espíritu Santo,\nR/ ten misericordia de nosotros.\n\nV/ Santísima Trinidad, un solo Dios,\nR/ ten misericordia de nosotros.\n\nV/ Santa María,\nR/ ruega por nosotros.\n\nV/ Santa Madre de Dios,\nR/ ruega por nosotros.\n\nV/ Santa Virgen de las vírgenes,\nR/ ruega por nosotros.\n\nV/ Madre de Cristo,\nR/ ruega por nosotros.\n\nV/ Madre de la Iglesia,\nR/ ruega por nosotros.\n\nV/ Madre de la misericordia,\nR/ ruega por nosotros.\n\nV/ Madre de la divina gracia,\nR/ ruega por nosotros.\n\nV/ Madre de la esperanza,\nR/ ruega por nosotros.\n\nV/ Madre purísima,\nR/ ruega por nosotros.\n\nV/ Madre castísima,\nR/ ruega por nosotros.\n\nV/ Madre siempre virgen,\nR/ ruega por nosotros.\n\nV/ Madre inmaculada,\nR/ ruega por nosotros.\n\nV/ Madre amable,\nR/ ruega por nosotros.\n\nV/ Madre admirable,\nR/ ruega por nosotros.\n\nV/ Madre del buen consejo,\nR/ ruega por nosotros.\n\nV/ Madre del Creador,\nR/ ruega por nosotros.\n\nV/ Madre del Salvador,\nR/ ruega por nosotros.\n\nV/ Virgen prudentísima,\nR/ ruega por nosotros.\n\nV/ Virgen digna de veneración,\nR/ ruega por nosotros.\n\nV/ Virgen digna de alabanza,\nR/ ruega por nosotros.\n\nV/ Virgen poderosa,\nR/ ruega por nosotros.\n\nV/ Virgen clemente,\nR/ ruega por nosotros.\n\nV/ Virgen fiel,\nR/ ruega por nosotros.\n\nV/ Espejo de justicia,\nR/ ruega por nosotros.\n\nV/ Trono de la sabiduría,\nR/ ruega por nosotros.\n\nV/ Causa de nuestra alegría,\nR/ ruega por nosotros.\n\nV/ Vaso espiritual,\nR/ ruega por nosotros.\n\nV/ Vaso digno de honor,\nR/ ruega por nosotros.\n\nV/ Vaso de insigne devoción,\nR/ ruega por nosotros.\n\nV/ Rosa mística,\nR/ ruega por nosotros.\n\nV/ Torre de David,\nR/ ruega por nosotros.\n\nV/ Torre de marfil,\nR/ ruega por nosotros.\n\nV/ Casa de oro,\nR/ ruega por nosotros.\n\nV/ Arca de la Alianza,\nR/ ruega por nosotros.\n\nV/ Puerta del cielo,\nR/ ruega por nosotros.\n\nV/ Estrella de la mañana,\nR/ ruega por nosotros.\n\nV/ Salud de los enfermos,\nR/ ruega por nosotros.\n\nV/ Refugio de los pecadores,\nR/ ruega por nosotros.\n\nV/ Consuelo de los migrantes,\nR/ ruega por nosotros.\n\nV/ Consoladora de los afligidos,\nR/ ruega por nosotros.\n\nV/ Auxilio de los cristianos,\nR/ ruega por nosotros.\n\nV/ Reina de los ángeles,\nR/ ruega por nosotros.\n\nV/ Reina de los patriarcas,\nR/ ruega por nosotros.\n\nV/ Reina de los profetas,\nR/ ruega por nosotros.\n\nV/ Reina de los apóstoles,\nR/ ruega por nosotros.\n\nV/ Reina de los mártires,\nR/ ruega por nosotros.\n\nV/ Reina de los confesores,\nR/ ruega por nosotros.\n\nV/ Reina de las vírgenes,\nR/ ruega por nosotros.\n\nV/ Reina de todos los santos,\nR/ ruega por nosotros.\n\nV/ Reina concebida sin pecado original,\nR/ ruega por nosotros.\n\nV/ Reina asunta al cielo,\nR/ ruega por nosotros.\n\nV/ Reina del santísimo Rosario,\nR/ ruega por nosotros.\n\nV/ Reina de la familia,\nR/ ruega por nosotros.\n\nV/ Reina de nuestros corazones,\nR/ ruega por nosotros.\n\nV/ Reina de nuestros hogares,\nR/ ruega por nosotros.\n\nV/ Reina de Nicaragua,\nR/ ruega por nosotros.\n\nV/ Reina de la paz,\nR/ ruega por nosotros."
+  },
+  {
+   "titulo": "Cordero de Dios",
+   "texto": "V/ Cordero de Dios, que quitas el pecado del mundo.\nR/ Perdónanos, Señor.\n\nV/ Cordero de Dios, que quitas el pecado del mundo.\nR/ Escúchanos, Señor.\n\nV/ Cordero de Dios, que quitas el pecado del mundo.\nR/ Ten misericordia de nosotros."
+  },
+  {
+   "titulo": "Ruega por nosotros",
+   "texto": "V/ Ruega por nosotros, Santa Madre de Dios.\nR/ Para que seamos dignos de alcanzar las gracias y promesas de nuestro Señor Jesucristo. Amén."
+  },
+  {
+   "titulo": "Te rogamos, Señor",
+   "texto": "Te rogamos, Señor Dios nuestro, nos concedas a nosotros tus siervos gozar de perpetua salud de alma y cuerpo, y por la gloriosa intercesión de la bienaventurada siempre Virgen María, líbranos de las tristezas presentes y concédenos las alegrías del cielo. Por Jesucristo nuestro Señor. Amén."
+  },
+  {
+   "titulo": "Bendita sea tu pureza",
+   "texto": "Bendita sea tu pureza y eternamente lo sea, pues todo un Dios se recrea en tan graciosa belleza. A ti, celestial Princesa, Virgen sagrada María, te ofrezco en este día alma, vida y corazón. Mírame con compasión, no me dejes, Madre mía."
+  },
+  {
+   "titulo": "Agradecimiento",
+   "texto": "En silencio o en voz alta, cada uno dé gracias a la Virgen con sus propias palabras."
+  },
+  {
+   "titulo": "Dulce Madre",
+   "texto": "Dulce Madre, no te alejes, tu vista de mí no apartes. Ven conmigo a todas partes y solo nunca me dejes. Ya que me proteges tanto como verdadera Madre, haz que me bendiga el Padre, el Hijo y el Espíritu Santo. Amén."
+  }
+ ],
+ "coronilla": {
+  "inicio": [
+   {
+    "titulo": "Señal de la cruz",
+    "texto": "Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro. En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén."
+   },
+   {
+    "titulo": "Oración inicial",
+    "texto": "Expiraste, Jesús, pero la fuente de vida brotó para las almas y el océano de misericordia se abrió para el mundo entero. Oh fuente de vida, insondable misericordia divina, envuelve al mundo entero y derrámate sobre nosotros hasta tu última gota."
+   },
+   {
+    "titulo": "Yo confieso",
+    "texto": "Yo confieso ante Dios todopoderoso, y ante ustedes, hermanos, que he pecado mucho de pensamiento, palabra, obra y omisión. Por mi culpa, por mi culpa, por mi gran culpa. Por eso ruego a santa María, siempre Virgen, a los ángeles, a los santos y a ustedes, hermanos, que intercedan por mí ante Dios, nuestro Señor. Amén."
+   },
+   {
+    "titulo": "Padre nuestro",
+    "texto": "Padre nuestro, que estás en el cielo, santificado sea tu Nombre; venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo.\nDanos hoy nuestro pan de cada día; perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación, y líbranos del mal. Amén."
+   },
+   {
+    "titulo": "Ave María",
+    "texto": "Dios te salve, María, llena eres de gracia, el Señor es contigo. Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús.\nSanta María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén."
+   },
+   {
+    "titulo": "Gloria",
+    "texto": "Gloria al Padre, y al Hijo, y al Espíritu Santo. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén."
+   },
+   {
+    "titulo": "Credo",
+    "texto": "Creo en Dios, Padre todopoderoso, Creador del cielo y de la tierra. Creo en Jesucristo, su único Hijo, nuestro Señor, que fue concebido por obra y gracia del Espíritu Santo, nació de santa María Virgen, padeció bajo el poder de Poncio Pilato, fue crucificado, muerto y sepultado, descendió a los infiernos, al tercer día resucitó de entre los muertos, subió a los cielos y está sentado a la derecha de Dios, Padre todopoderoso. Desde allí ha de venir a juzgar a vivos y muertos.\nCreo en el Espíritu Santo, la santa Iglesia católica, la comunión de los santos, el perdón de los pecados, la resurrección de la carne y la vida eterna. Amén."
+   },
+   {
+    "titulo": "Ofrecimiento",
+    "texto": ""
+   }
+  ],
+  "padre_eterno": "Padre Eterno, te ofrezco el Cuerpo, la Sangre, el Alma y la Divinidad de tu amadísimo Hijo, nuestro Señor Jesucristo, como propiciación de nuestros pecados y los del mundo entero.",
+  "pasion": "V/ Por su dolorosa Pasión,\nR/ ten misericordia de nosotros y del mundo entero.",
+  "confio": "Jesús, en vos confío.\nJesús, en vos confío.\nJesús, en vos confío.",
+  "santo": "Santo Dios, Santo Fuerte, Santo Inmortal, ten piedad y misericordia de nosotros y del mundo entero.",
+  "sangre": "Oh Sangre y Agua que brotaste del Corazón de Jesús como un manantial de misericordia para nosotros, en vos confío.",
+  "letanias": "",
+  "cierre": "V/ Jesús,\nR/ en vos confío."
+ }
+}
