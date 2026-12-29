@@ -345,11 +345,12 @@ function ver(){var h=location.hash.slice(1),s=$(h);if(!s||s.tagName!="SECTION")h
 addEventListener("hashchange",ver);ver();
 function fecha(f){return new Date(f).toLocaleDateString("es-NI",{day:"numeric",month:"long",year:"numeric"})}
 fetch("version-android.json?t="+Date.now()).then(function(r){return r.json()}).then(function(d){pon("version",d.version);(d.novedades||[]).forEach(function(n){var l=document.createElement("li");l.textContent=n;$("novedades").appendChild(l)})}).catch(function(){});
+pon("lanzamiento","1 de enero de 2027");
 // Descargas, tamaño y fechas salen de GitHub Releases
 fetch("https://api.github.com/repos/gradualenostrum/graduale-links/releases?per_page=100").then(function(r){return r.json()}).then(function(rs){
 var con=[];rs.forEach(function(r){if(r.draft||r.prerelease)return;var a=r.assets.filter(function(x){return /\.apk$/i.test(x.name)});if(!a.length)return;con.push({f:r.published_at,a:a[0]})});
 if(!con.length)return;con.sort(function(x,y){return y.f.localeCompare(x.f)});var u=con[0];
-pon("peso",(u.a.size/1048576).toFixed(1)+" MB");pon("fecha",fecha(u.f));pon("lanzamiento",fecha(con[con.length-1].f));
+pon("peso",(u.a.size/1048576).toFixed(1)+" MB");pon("fecha",fecha(u.f));
 $("instalar").href=$("actualizar").href=u.a.browser_download_url}).catch(function(){});
 // Instalada y al día: solo Abrir. Con versión nueva: Actualizar y Abrir. Solo Chrome en Android lo sabe.
 function mayor(a,b){a=a.split(".");b=b.split(".");for(var i=0;i<Math.max(a.length,b.length);i++){var d=(+a[i]||0)-(+b[i]||0);if(d)return d>0}return false}
